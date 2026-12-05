@@ -1,156 +1,191 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LibreLauncher vs PojavLauncher: Best Minecraft Java on Android</title>
-    <meta name="description" content="Comparing LibreLauncher Android and other launchers? Discover why LibreLauncher is the lightest, fastest, and best way to play Minecraft Java Edition on your phone.">
-    <style>
-        :root { 
-            --bg-color: #0c0a09; 
-            --text-main: #f5f5f5; 
-            --text-muted: #a8a29e; 
-            --accent-color: #d97706; 
-            --accent-glow: rgba(217, 119, 6, 0.4);
-            --card-bg: #1c1917; 
-            --card-border: #292524; 
-        }
-        body { 
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; 
-            background-color: var(--bg-color); 
-            background-image: radial-gradient(circle at top, rgba(217, 119, 6, 0.08) 0%, transparent 60%);
-            color: var(--text-main); 
-            margin: 0; 
-            padding: 0; 
-            line-height: 1.6; 
-            overflow-x: hidden; 
-            box-sizing: border-box;
-        }
-        
-        /* Sticky Scrollable Nav */
-        nav { 
-            display: flex; 
-            align-items: center;
-            justify-content: center;
-            gap: 12px; 
-            padding: 15px 20px; 
-            background-color: rgba(12, 10, 9, 0.9);
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid var(--card-border);
-            overflow-x: auto; 
-            white-space: nowrap; 
-            box-sizing: border-box;
-            width: 100vw;
-        }
-        nav::-webkit-scrollbar { display: none; }
-        nav { -ms-overflow-style: none; scrollbar-width: none; }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://polskiewin.github.io/libre-launcher-vs-pojavlauncher/">
+  <title>LibreLauncher vs PojavLauncher: Best Minecraft Java on Android</title>
+  <meta name="description" content="Comparing LibreLauncher Android and other launchers? Discover why LibreLauncher is the lightest, fastest, and best way to play Minecraft Java Edition on your phone.">
+  <meta name="theme-color" content="#14110F">
 
-        nav a { 
-            color: var(--text-muted); 
-            text-decoration: none; 
-            font-weight: 600; 
-            font-size: 14px; 
-            padding: 8px 16px; 
-            border-radius: 999px; 
-            background-color: var(--card-bg); 
-            border: 1px solid var(--card-border); 
-            flex-shrink: 0;
-        }
-        nav a:hover, nav a.active { 
-            color: var(--accent-color); 
-            border-color: var(--accent-color); 
-            box-shadow: 0 0 10px var(--accent-glow);
-        }
+  <meta property="og:title" content="LibreLauncher vs PojavLauncher: Best Minecraft Java on Android">
+  <meta property="og:description" content="Comparing LibreLauncher Android and other launchers? Discover why LibreLauncher is the lightest, fastest, and best way to play Minecraft Java Edition on your phone.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://polskiewin.github.io/libre-launcher-vs-pojavlauncher/">
+  <meta property="og:image" content="https://polskiewin.github.io/assets/screenshots/home_hub.jpg">
 
-        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
-        
-        /* Breadcrumbs */
-        .breadcrumbs { font-size: 14px; color: var(--text-muted); margin-top: 10px; margin-bottom: 20px; }
-        .breadcrumbs a { color: var(--accent-color); text-decoration: none; }
+  <link rel="icon" type="image/png" href="/assets/libre-launcher-icon.png">
+  <link rel="apple-touch-icon" href="/assets/libre-launcher-icon.png">
 
-        h1 { color: var(--text-main); font-size: 32px; text-align: left; margin-top: 10px; line-height: 1.2; }
-        h1 span { color: var(--accent-color); text-shadow: 0 0 15px var(--accent-glow); }
-        
-        .intro-text { font-size: 16px; color: var(--text-main); margin-bottom: 30px; line-height: 1.7; }
-
-        .section-label { color: var(--accent-color); font-size: 14px; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; margin-top: 30px; margin-bottom: 15px; display: block; }
-        
-        /* Comparison Table Styling */
-        .comparison-table { width: 100%; border-collapse: collapse; margin-bottom: 30px; background: var(--card-bg); border-radius: 12px; overflow: hidden; border: 1px solid var(--card-border); }
-        .comparison-table th, .comparison-table td { padding: 15px; text-align: left; border-bottom: 1px solid var(--card-border); font-size: 15px; }
-        .comparison-table th { background-color: rgba(217, 119, 6, 0.1); color: var(--accent-color); font-weight: bold; }
-        .comparison-table td:first-child { font-weight: 600; color: var(--text-main); width: 35%; }
-        .comparison-table td { color: var(--text-muted); }
-        .comparison-table tr:last-child td { border-bottom: none; }
-        
-        /* Changed from Green to Amber Glow */
-        .win { color: var(--accent-color) !important; font-weight: bold; text-shadow: 0 0 8px var(--accent-glow); }
-
-    </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800;900&display=optional">
+  <link rel="stylesheet" href="../styles.css?v=12">
 </head>
 <body>
-    <nav>
-        <a href="/">Home</a>
-        <a href="/libre-launcher/">Launcher</a>
-        <a href="/minecraft-java-android/">Guide</a>
-    </nav>
-    
-    <div class="container">
-        <div class="breadcrumbs">
-            <a href="/">Home</a> &gt; Comparison Guide
+  <header class="header-wrapper">
+    <nav class="nav-pill-bar" aria-label="Main Navigation">
+      <div class="nav-top-row">
+        <a href="/" class="brand-pill" title="Libre Launcher Android Home">
+          <img src="/assets/libre-launcher-icon.png" alt="Libre Launcher Icon" class="brand-icon-img" width="24" height="24">
+          <span class="brand-name">Libre Launcher</span>
+          <span class="brand-badge">Android</span>
+        </a>
+        <div class="nav-actions">
+          <a href="https://discord.gg/KJpCVzRzRy" target="_blank" rel="noopener noreferrer" class="btn-pill-cta btn-discord" title="Join Libre Community Discord">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.929 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.893.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+            <span>Discord</span>
+          </a>
+          <a href="https://github.com/PolskieWin/libre-launcher" target="_blank" rel="noopener noreferrer" class="btn-pill-cta" title="View Source on GitHub">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            <span>GitHub</span>
+          </a>
         </div>
+      </div>
 
-        <h1>LibreLauncher vs. Others: <span>The Best Choice</span> for Android</h1>
-        
-        <p class="intro-text">
-            If you are trying to play Minecraft Java Edition on your phone, you have probably heard of PojavLauncher or other PC-focused tools. But not all launchers are built for mobile. Here is why <strong>LibreLauncher Android</strong> is a completely different experience.
-        </p>
-        
-        <span class="section-label">Head-to-Head Comparison</span>
-        
+      <div class="nav-tabs subpage-nav-tabs" role="navigation" aria-label="Page Navigation">
+        <a href="/" class="nav-tab-btn">Home</a>
+        <a href="/libre-launcher/" class="nav-tab-btn">Launcher</a>
+        <a href="/minecraft-java-android/" class="nav-tab-btn">Guide</a>
+        <a href="/libre-launcher-features/" class="nav-tab-btn">Features</a>
+        <a href="/why-libre-launcher/" class="nav-tab-btn">Why Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container subpage-main">
+    <section class="subpage-hero">
+      <div class="breadcrumbs"><a href="/">Home</a> &gt; <span>Comparison Guide</span></div>
+      <div>
+        <div class="hero-pill-badge">
+          <span class="dot"></span>
+          <span>Head-to-Head Comparison</span>
+        </div>
+      </div>
+
+      <h1 class="hero-title">
+        LibreLauncher vs. Others: <br>
+        <span class="gradient-text">The Best Choice</span> for Android
+      </h1>
+      <p class="hero-subtitle">
+        If you are trying to play Minecraft Java Edition on your phone, you have probably heard of PojavLauncher or other legacy tools. Here is why <strong>LibreLauncher Android</strong> delivers a completely different experience.
+      </p>
+    </section>
+
+    <section class="subpage-section">
+      <div class="section-header">
+        <span class="section-tag">Architecture &amp; Benchmarks</span>
+        <h2 class="section-title">Feature Matrix</h2>
+      </div>
+
+      <!-- Desktop Comparison Table -->
+      <div class="table-wrapper">
         <table class="comparison-table">
-            <thead>
-                <tr>
-                    <th>Feature</th>
-                    <th>LibreLauncher</th>
-                    <th>Other Launchers</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Platform Focus</td>
-                    <td class="win">Android Optimized</td>
-                    <td>PC / Mixed</td>
-                </tr>
-                <tr>
-                    <td>App Size</td>
-                    <td class="win">Ultra-light (31 MB)</td>
-                    <td>Heavy (100 MB+)</td>
-                </tr>
-                <tr>
-                    <td>Core Engine</td>
-                    <td class="win">Rust Core (Sub-15s boot)</td>
-                    <td>Standard Java</td>
-                </tr>
-                <tr>
-                    <td>Ads & Paywalls</td>
-                    <td class="win">100% Free & Open Source</td>
-                    <td>Often contains ads</td>
-                </tr>
-                <tr>
-                    <td>Touch Controls</td>
-                    <td class="win">Native (&lt;2ms latency)</td>
-                    <td>Clunky / Virtual Mouse</td>
-                </tr>
-            </tbody>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th class="col-highlight">LibreLauncher</th>
+              <th>Other Launchers</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="table-feature-title">Platform Focus</span></td>
+              <td class="col-highlight"><span class="badge-tag-libre">Android Optimized</span></td>
+              <td><span class="badge-tag-alt">PC / Mixed Legacy</span></td>
+            </tr>
+            <tr>
+              <td><span class="table-feature-title">App Size</span></td>
+              <td class="col-highlight"><span class="badge-tag-libre">Ultra-light (31 MB)</span></td>
+              <td><span class="badge-tag-alt">Heavy (100 MB+)</span></td>
+            </tr>
+            <tr>
+              <td><span class="table-feature-title">Core Engine</span></td>
+              <td class="col-highlight"><span class="badge-tag-libre">Rust Core (Sub-15s boot)</span></td>
+              <td><span class="badge-tag-alt">Standard Java</span></td>
+            </tr>
+            <tr>
+              <td><span class="table-feature-title">Ads &amp; Paywalls</span></td>
+              <td class="col-highlight"><span class="badge-tag-libre">100% Free &amp; Open Source</span></td>
+              <td><span class="badge-tag-alt">Often contains ads</span></td>
+            </tr>
+            <tr>
+              <td><span class="table-feature-title">Touch Controls</span></td>
+              <td class="col-highlight"><span class="badge-tag-libre">Native (&lt;2ms latency)</span></td>
+              <td><span class="badge-tag-alt">Clunky / Virtual Mouse</span></td>
+            </tr>
+          </tbody>
         </table>
+      </div>
 
-        <span class="section-label">Why Size Matters</span>
-        <p class="intro-text">
-            Many players confuse PC launchers with Android ones. If a developer makes a launcher for Windows, it will likely run terribly on a mobile phone. LibreLauncher strips away the bloat. At just 31 MB, it boots your game faster and uses less RAM, leaving more memory for the actual game to run smoothly.
-        </p>
+      <!-- Mobile Stacked Comparison Cards (< 640px) -->
+      <div class="comparison-cards-mobile">
+        <div class="matrix-card">
+          <div class="matrix-card-header"><h3 class="matrix-feature-name">Platform Focus</h3></div>
+          <div class="matrix-row libre-highlight"><span class="matrix-label">LibreLauncher</span><span class="badge-tag-libre">Android Optimized</span></div>
+          <div class="matrix-row"><span class="matrix-label">Other Launchers</span><span class="badge-tag-alt">PC / Mixed Legacy</span></div>
+        </div>
+        <div class="matrix-card">
+          <div class="matrix-card-header"><h3 class="matrix-feature-name">App Size</h3></div>
+          <div class="matrix-row libre-highlight"><span class="matrix-label">LibreLauncher</span><span class="badge-tag-libre">Ultra-light (31 MB)</span></div>
+          <div class="matrix-row"><span class="matrix-label">Other Launchers</span><span class="badge-tag-alt">Heavy (100 MB+)</span></div>
+        </div>
+        <div class="matrix-card">
+          <div class="matrix-card-header"><h3 class="matrix-feature-name">Core Engine</h3></div>
+          <div class="matrix-row libre-highlight"><span class="matrix-label">LibreLauncher</span><span class="badge-tag-libre">Rust Core (Sub-15s boot)</span></div>
+          <div class="matrix-row"><span class="matrix-label">Other Launchers</span><span class="badge-tag-alt">Standard Java</span></div>
+        </div>
+        <div class="matrix-card">
+          <div class="matrix-card-header"><h3 class="matrix-feature-name">Ads &amp; Paywalls</h3></div>
+          <div class="matrix-row libre-highlight"><span class="matrix-label">LibreLauncher</span><span class="badge-tag-libre">100% Free &amp; Open Source</span></div>
+          <div class="matrix-row"><span class="matrix-label">Other Launchers</span><span class="badge-tag-alt">Often contains ads</span></div>
+        </div>
+        <div class="matrix-card">
+          <div class="matrix-card-header"><h3 class="matrix-feature-name">Touch Controls</h3></div>
+          <div class="matrix-row libre-highlight"><span class="matrix-label">LibreLauncher</span><span class="badge-tag-libre">Native (&lt;2ms latency)</span></div>
+          <div class="matrix-row"><span class="matrix-label">Other Launchers</span><span class="badge-tag-alt">Clunky / Virtual Mouse</span></div>
+        </div>
+      </div>
+    </section>
 
-        <!-- Bottom Button Removed -->
+    <section class="subpage-section">
+      <div class="disambiguation-card">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+        <div>
+          <h4>Why Size &amp; Native Architecture Matter</h4>
+          <p>
+            Many launchers simply wrap desktop code for Android. LibreLauncher strips away the bloat: at just 31 MB, with critical paths rewritten in Rust, it boots faster and leaves more RAM free for Minecraft worlds and modpacks.
+          </p>
+        </div>
+      </div>
+
+      <div class="subpage-cta-row">
+        <a href="/libre-launcher/" class="faq-btn faq-btn-primary">Get LibreLauncher</a>
+        <a href="/#comparison" class="faq-btn faq-btn-secondary">Full Benchmark Matrix</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="footer-brand-title">Libre Ecosystem &bull; PolskieWin</span>
+          <span class="footer-brand-tag">Free &amp; Open Source Software built for raw performance and privacy.</span>
+        </div>
+        <div class="footer-links">
+          <a href="/libre-launcher-vs-pojavlauncher/" class="footer-link-pill">vs PojavLauncher</a>
+          <a href="https://github.com/PolskieWin" target="_blank" rel="noopener noreferrer" class="footer-link-pill">GitHub @PolskieWin</a>
+          <a href="https://discord.gg/KJpCVzRzRy" target="_blank" rel="noopener noreferrer" class="footer-link-pill">Discord</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>Canonical deployment: <a href="https://polskiewin.github.io/" style="color: var(--md-sys-color-primary);">https://polskiewin.github.io/</a></div>
+        <div>Licensed under LGPLv3 &bull; Zero telemetry &bull; Pure open source</div>
+      </div>
     </div>
+  </footer>
+
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a9eb8c618674fe9803bcbbfe78318b9"}'></script>
 </body>
 </html>

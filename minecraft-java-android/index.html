@@ -1,68 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>How to Play Minecraft Java on Android (Step-by-Step Guide)</title>
-    <meta name="description" content="Learn how to play Minecraft Java Edition on your Android phone easily using LibreLauncher. Step-by-step tutorial with no lag.">
-    <style>
-        :root { --bg-color: #0c0a09; --text-main: #f5f5f5; --text-muted: #a8a29e; --accent-color: #d97706; --accent-glow: rgba(217, 119, 6, 0.4); --card-bg: #1c1917; --card-border: #292524; }
-        html, body { max-width: 100vw; overflow-x: hidden; margin: 0; padding: 0; }
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background-color: var(--bg-color); background-image: radial-gradient(circle at top, rgba(217, 119, 6, 0.08) 0%, transparent 60%); color: var(--text-main); line-height: 1.6; box-sizing: border-box; }
-        
-        .nav-container { padding: 15px 20px; background: rgba(12, 10, 9, 0.9); backdrop-filter: blur(10px); border-bottom: 1px solid var(--card-border); overflow-x: auto; white-space: nowrap; }
-        .nav-container::-webkit-scrollbar { display: none; }
-        .nav-tabs { display: inline-flex; background: var(--card-bg); border-radius: 999px; padding: 5px; border: 1px solid var(--card-border); }
-        .nav-tabs a { color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 14px; padding: 8px 20px; border-radius: 999px; transition: all 0.3s; }
-        .nav-tabs a.active { background: var(--accent-color); color: #000; box-shadow: 0 0 15px var(--accent-glow); }
-        .nav-tabs a:hover:not(.active) { color: var(--text-main); }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://polskiewin.github.io/minecraft-java-android/">
+  <title>How to Play Minecraft Java on Android (Step-by-Step Guide)</title>
+  <meta name="description" content="Learn how to play Minecraft Java Edition on your Android phone easily using LibreLauncher. Step-by-step tutorial with no lag.">
+  <meta name="theme-color" content="#14110F">
 
-        .container { max-width: 800px; margin: 0 auto; padding: 20px; box-sizing: border-box; }
-        .breadcrumbs { font-size: 14px; color: var(--text-muted); margin-top: 10px; margin-bottom: 20px; }
-        .breadcrumbs a { color: var(--accent-color); text-decoration: none; }
-        h1 { color: var(--text-main); font-size: 32px; text-align: left; margin-top: 10px; line-height: 1.2; }
-        h1 span { color: var(--accent-color); text-shadow: 0 0 15px var(--accent-glow); }
-        .badges { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 30px; }
-        .badge { background: var(--card-bg); border: 1px solid var(--card-border); padding: 6px 14px; border-radius: 999px; font-size: 13px; color: var(--text-muted); }
-        .intro-text { font-size: 18px; color: var(--text-main); margin-bottom: 30px; line-height: 1.7; }
-        .intro-text strong { color: #fff; }
-        .section-label { color: var(--accent-color); font-size: 14px; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; display: block; }
-        h2 { color: var(--text-main); font-size: 26px; margin-top: 0; margin-bottom: 20px; }
-        .btn { display: block; background-color: var(--accent-color); color: #000; text-align: center; padding: 18px; text-decoration: none; font-size: 18px; font-weight: bold; border-radius: 999px; margin: 40px 0; box-shadow: 0 0 20px var(--accent-glow); transition: all 0.3s ease; }
-        .btn:hover { box-shadow: 0 0 35px var(--accent-glow); transform: translateY(-2px); }
-        ol { padding-left: 0; list-style: none; counter-reset: steps; }
-        li { margin-bottom: 25px; font-size: 16px; color: var(--text-muted); position: relative; padding-left: 50px; }
-        li::before { counter-increment: steps; content: counter(steps); position: absolute; left: 0; top: 0; width: 34px; height: 34px; background-color: rgba(217, 119, 6, 0.15); color: var(--accent-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 16px; box-shadow: 0 0 10px rgba(217, 119, 6, 0.2); }
-        li strong { color: var(--text-main); display: block; margin-bottom: 5px; font-size: 18px;}
-    </style>
+  <meta property="og:title" content="How to Play Minecraft Java on Android (Step-by-Step Guide)">
+  <meta property="og:description" content="Learn how to play Minecraft Java Edition on your Android phone easily using LibreLauncher. Step-by-step tutorial with no lag.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://polskiewin.github.io/minecraft-java-android/">
+  <meta property="og:image" content="https://polskiewin.github.io/assets/screenshots/home_hub.jpg">
+
+  <link rel="icon" type="image/png" href="/assets/libre-launcher-icon.png">
+  <link rel="apple-touch-icon" href="/assets/libre-launcher-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800;900&display=optional">
+  <link rel="stylesheet" href="../styles.css?v=12">
 </head>
 <body>
-    <div class="nav-container">
-        <div class="nav-tabs">
-            <a href="/">Home</a>
-            <a href="/libre-launcher/">Launcher</a>
-            <a href="/minecraft-java-android/" class="active">Guide</a>
-            <a href="/libre-launcher-features/">Features</a>
-            <a href="/why-libre-launcher/">Why Us</a>
+  <header class="header-wrapper">
+    <nav class="nav-pill-bar" aria-label="Main Navigation">
+      <div class="nav-top-row">
+        <a href="/" class="brand-pill" title="Libre Launcher Android Home">
+          <img src="/assets/libre-launcher-icon.png" alt="Libre Launcher Icon" class="brand-icon-img" width="24" height="24">
+          <span class="brand-name">Libre Launcher</span>
+          <span class="brand-badge">Android</span>
+        </a>
+        <div class="nav-actions">
+          <a href="https://discord.gg/KJpCVzRzRy" target="_blank" rel="noopener noreferrer" class="btn-pill-cta btn-discord" title="Join Libre Community Discord">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.929 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.893.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+            <span>Discord</span>
+          </a>
+          <a href="https://github.com/PolskieWin/libre-launcher" target="_blank" rel="noopener noreferrer" class="btn-pill-cta" title="View Source on GitHub">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            <span>GitHub</span>
+          </a>
         </div>
-    </div>
-    
+      </div>
+
+      <div class="nav-tabs subpage-nav-tabs" role="navigation" aria-label="Page Navigation">
+        <a href="/" class="nav-tab-btn">Home</a>
+        <a href="/libre-launcher/" class="nav-tab-btn">Launcher</a>
+        <a href="/minecraft-java-android/" class="nav-tab-btn active" aria-current="page">Guide</a>
+        <a href="/libre-launcher-features/" class="nav-tab-btn">Features</a>
+        <a href="/why-libre-launcher/" class="nav-tab-btn">Why Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container subpage-main">
+    <section class="subpage-hero">
+      <div class="breadcrumbs"><a href="/">Home</a> &gt; <span>Minecraft Java on Android Guide</span></div>
+      <div>
+        <div class="hero-pill-badge">
+          <span class="dot"></span>
+          <span>Installation Guide &bull; Updated 2026</span>
+        </div>
+      </div>
+
+      <h1 class="hero-title">
+        How to Play <span class="gradient-text">Minecraft Java</span> on Android
+      </h1>
+      <p class="hero-subtitle">
+        This guide walks you through every step to run full <strong>Minecraft: Java Edition</strong> on your Android phone using <strong>LibreLauncher</strong>. No emulators, no lag tricks — just the real game.
+      </p>
+
+      <div class="hero-specs-chips hero-pills">
+        <div class="spec-chip hero-pill">Setup Time: <strong>5 Minutes</strong></div>
+        <div class="spec-chip hero-pill">Requirement: <strong>Android 8.0+</strong></div>
+        <div class="spec-chip hero-pill">Cost: <strong>100% Free</strong></div>
+        <div class="spec-chip hero-pill">Auth: <strong>Microsoft Account</strong></div>
+      </div>
+    </section>
+
+    <section class="subpage-section">
+      <div class="section-header">
+        <span class="section-tag">Step-by-Step Setup</span>
+        <h2 class="section-title">5 Steps to Minecraft Java on Android</h2>
+      </div>
+
+      <ol class="guide-steps-list">
+        <li class="guide-step-card">
+          <div class="guide-step-content">
+            <h3>Download LibreLauncher</h3>
+            <p>Go to our launcher page and download the latest APK file (31 MB stripped or 109 MB full bundle with Java 21 &amp; 25).</p>
+          </div>
+        </li>
+        <li class="guide-step-card">
+          <div class="guide-step-content">
+            <h3>Install the App</h3>
+            <p>Open the APK on your Android device and allow installation from unknown sources if prompted by Android.</p>
+          </div>
+        </li>
+        <li class="guide-step-card">
+          <div class="guide-step-content">
+            <h3>Log in</h3>
+            <p>Open LibreLauncher and sign in securely with your official Microsoft / Minecraft account via OAuth.</p>
+          </div>
+        </li>
+        <li class="guide-step-card">
+          <div class="guide-step-content">
+            <h3>Allocate RAM &amp; Renderer</h3>
+            <p>Go to settings, allocate 2 GB–4 GB of RAM, pick your GPU renderer (Turnip Vulkan or Zink/GLES), and select your Minecraft Java version.</p>
+          </div>
+        </li>
+        <li class="guide-step-card">
+          <div class="guide-step-content">
+            <h3>Hit Play!</h3>
+            <p>Wait for the game files to download and start playing Minecraft Java Edition with native Rust touch controls or a Bluetooth gamepad.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="subpage-cta-row">
+        <a href="/libre-launcher/" class="faq-btn faq-btn-primary">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/></svg>
+          <span>Download LibreLauncher Here</span>
+        </a>
+        <a href="/libre-launcher-features/" class="faq-btn faq-btn-secondary">Explore Features</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
     <div class="container">
-        <div class="breadcrumbs"><a href="/">Home</a> &gt; Minecraft Java on Android Guide</div>
-        <h1>How to Play <span>Minecraft Java</span> on Android (Step-by-Step)</h1>
-        <div class="badges"><span class="badge">5 minutes</span><span class="badge">Android 8.0+</span><span class="badge">Free</span><span class="badge">Microsoft Account Required</span><span class="badge">Updated 2026</span></div>
-        <p class="intro-text">This guide walks you through every step to run full <strong>Minecraft Java Edition</strong> on your Android phone using <strong>LibreLauncher</strong>, a free open-source launcher. No emulators, no lag tricks — just the real game.</p>
-        
-        <span class="section-label">Installation Guide</span>
-        <h2>5 Steps to Minecraft Java on Android</h2>
-        <ol>
-            <li><strong>Download LibreLauncher</strong> Go to our launcher page and download the latest APK file.</li>
-            <li><strong>Install the App</strong> Open the APK on your Android device and allow installation from unknown sources if prompted.</li>
-            <li><strong>Log in</strong> Open the app and log in securely with your official Microsoft/Minecraft account.</li>
-            <li><strong>Allocate RAM</strong> Go to settings, allocate 2GB-4GB of RAM, and select your Minecraft version.</li>
-            <li><strong>Hit Play!</strong> Wait for the game files to download and start playing.</li>
-        </ol>
-        <a href="/libre-launcher/" class="btn">Download LibreLauncher Here</a>
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="footer-brand-title">Libre Ecosystem &bull; PolskieWin</span>
+          <span class="footer-brand-tag">Free &amp; Open Source Software built for raw performance and privacy.</span>
+        </div>
+        <div class="footer-links">
+          <a href="/libre-launcher-vs-pojavlauncher/" class="footer-link-pill">vs PojavLauncher</a>
+          <a href="https://github.com/PolskieWin" target="_blank" rel="noopener noreferrer" class="footer-link-pill">GitHub @PolskieWin</a>
+          <a href="https://discord.gg/KJpCVzRzRy" target="_blank" rel="noopener noreferrer" class="footer-link-pill">Discord</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>Canonical deployment: <a href="https://polskiewin.github.io/" style="color: var(--md-sys-color-primary);">https://polskiewin.github.io/</a></div>
+        <div>Licensed under LGPLv3 &bull; Zero telemetry &bull; Pure open source</div>
+      </div>
     </div>
+  </footer>
+
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a9eb8c618674fe9803bcbbfe78318b9"}'></script>
 </body>
 </html>
