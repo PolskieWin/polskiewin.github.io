@@ -10,6 +10,14 @@ Official production website for **Libre Launcher (Android)** — the open-source
 - **TikTok**: [@librelauncher](https://www.tiktok.com/@librelauncher)
 - **Contact Email**: polskievibedev@gmail.com
 
+## Pages
+- **Home**: [https://polskiewin.github.io/](https://polskiewin.github.io/) (`index.html`)
+- **Launcher Download**: [https://polskiewin.github.io/libre-launcher/](https://polskiewin.github.io/libre-launcher/) (`libre-launcher/index.html`)
+- **Android Setup Guide**: [https://polskiewin.github.io/minecraft-java-android/](https://polskiewin.github.io/minecraft-java-android/) (`minecraft-java-android/index.html`)
+- **Features**: [https://polskiewin.github.io/libre-launcher-features/](https://polskiewin.github.io/libre-launcher-features/) (`libre-launcher-features/index.html`)
+- **Why LibreLauncher**: [https://polskiewin.github.io/why-libre-launcher/](https://polskiewin.github.io/why-libre-launcher/) (`why-libre-launcher/index.html`)
+- **LibreLauncher vs PojavLauncher**: [https://polskiewin.github.io/libre-launcher-vs-pojavlauncher/](https://polskiewin.github.io/libre-launcher-vs-pojavlauncher/) (`libre-launcher-vs-pojavlauncher/index.html`)
+
 ## Technical Architecture
 - Mobile-first Material Design 3 (Material You) dark theme with dynamic palette tokens.
 - Strict Core Web Vitals optimization: zero cumulative layout shift (CLS = 0), sub-300ms Largest Contentful Paint (LCP).
