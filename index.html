@@ -41,6 +41,10 @@
   <!-- Cache-Busted Stylesheet -->
   <link rel="stylesheet" href="styles.css?v=12">
 
+  <!-- GoatCounter Analytics -->
+  <script data-goatcounter="https://YOUR_CODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="/track.js"></script>
+
   <!-- Structured Data: Machine-Readable SoftwareApplication + WebSite + FAQPage Schema.org JSON-LD -->
   <script type="application/ld+json">
   {
@@ -1305,42 +1309,6 @@
 
   <!-- Cache-Busted Script -->
   <script src="app.js?v=8" defer></script>
-
-  <!-- GoatCounter Download Click Tracking -->
-  <script data-goatcounter="https://YOUR_GOATCOUNTER_CODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-  <script>
-    function trackDownload(event, link) {
-      var goatCode = 'YOUR_GOATCOUNTER_CODE';
-      var href = link && link.href ? link.href : '';
-      var label = (link && (link.id || link.textContent)) ? (link.id || link.textContent.trim()) : 'download';
-      var endpoint = 'https://' + goatCode + '.goatcounter.com/count';
-      var query = '?p=' + encodeURIComponent('/click/download/' + label) + '&t=' + encodeURIComponent('Download Click') + '&e=true';
-
-      try {
-        if (window.goatcounter && typeof window.goatcounter.count === 'function') {
-          window.goatcounter.count({
-            path: '/click/download/' + label,
-            title: 'Download Click',
-            event: true
-          });
-        } else if (navigator.sendBeacon) {
-          navigator.sendBeacon(endpoint + query);
-        } else {
-          fetch(endpoint + query, { mode: 'no-cors', keepalive: true }).catch(function () {});
-        }
-      } catch (e) {}
-
-      if (!href || !event || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || (link && link.target === '_blank')) {
-        return true;
-      }
-
-      event.preventDefault();
-      setTimeout(function () {
-        window.location.href = href;
-      }, 150);
-      return false;
-    }
-  </script>
 
   <!-- Cloudflare Web Analytics -->
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a9eb8c618674fe9803bcbbfe78318b9"}'></script>

@@ -21,6 +21,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800;900&display=optional">
   <link rel="stylesheet" href="../styles.css?v=12">
+  <script data-goatcounter="https://YOUR_CODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="/track.js"></script>
 </head>
 <body>
   <header class="header-wrapper">
@@ -142,39 +144,6 @@
     </div>
   </footer>
 
-  <script data-goatcounter="https://YOUR_GOATCOUNTER_CODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-  <script>
-    function trackDownload(event, link) {
-      var goatCode = 'YOUR_GOATCOUNTER_CODE';
-      var href = link && link.href ? link.href : '';
-      var endpoint = 'https://' + goatCode + '.goatcounter.com/count';
-      var query = '?p=' + encodeURIComponent('/click/download/libre-launcher') + '&t=' + encodeURIComponent('Download Click') + '&e=true';
-
-      try {
-        if (window.goatcounter && typeof window.goatcounter.count === 'function') {
-          window.goatcounter.count({
-            path: '/click/download/libre-launcher',
-            title: 'Download Click',
-            event: true
-          });
-        } else if (navigator.sendBeacon) {
-          navigator.sendBeacon(endpoint + query);
-        } else {
-          fetch(endpoint + query, { mode: 'no-cors', keepalive: true }).catch(function () {});
-        }
-      } catch (e) {}
-
-      if (!href || !event || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || (link && link.target === '_blank')) {
-        return true;
-      }
-
-      event.preventDefault();
-      setTimeout(function () {
-        window.location.href = href;
-      }, 150);
-      return false;
-    }
-  </script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a9eb8c618674fe9803bcbbfe78318b9"}'></script>
 </body>
 </html>
