@@ -1,20 +1,24 @@
 function trackDownload(event, link) {
   var href = link && link.href ? link.href : '';
   var gcScript = document.querySelector('script[data-goatcounter]');
-  var endpoint = (gcScript && gcScript.getAttribute('data-goatcounter')) || 'https://YOUR_CODE.goatcounter.com/count';
-  var query = '?p=' + encodeURIComponent('/apk-download') + '&t=' + encodeURIComponent('APK Download') + '&e=true';
+  var endpoint = (gcScript && gcScript.getAttribute('data-goatcounter')) || 'https://polskie.goatcounter.com/count';
+  var clickPath = (link && link.getAttribute('data-goatcounter-click')) || 'apk-download';
+  var query = '?p=' + encodeURIComponent(clickPath) + '&t=' + encodeURIComponent('APK Download') + '&e=true';
 
   try {
-    if (window.goatcounter && typeof window.goatcounter.count === 'function') {
-      window.goatcounter.count({
-        path: '/apk-download',
-        title: 'APK Download',
-        event: true
-      });
-    } else if (navigator.sendBeacon) {
-      navigator.sendBeacon(endpoint + query);
-    } else {
-      fetch(endpoint + query, { mode: 'no-cors', keepalive: true }).catch(function () {});
+    var nativeClickBound = window.goatcounter && typeof window.goatcounter.count === 'function' && link && link.hasAttribute('data-goatcounter-click');
+    if (!nativeClickBound) {
+      if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+        window.goatcounter.count({
+          path: clickPath,
+          title: 'APK Download',
+          event: true
+        });
+      } else if (navigator.sendBeacon) {
+        navigator.sendBeacon(endpoint + query);
+      } else {
+        fetch(endpoint + query, { mode: 'no-cors', keepalive: true }).catch(function () {});
+      }
     }
   } catch (e) {}
 
