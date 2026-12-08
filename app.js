@@ -13,9 +13,11 @@
 
   // Constants & Fallbacks
   const GITHUB_REPO_API = 'https://api.github.com/repos/PolskieWin/libre-launcher/releases/latest';
-  const FALLBACK_RELEASE_URL = 'https://github.com/PolskieWin/libre-launcher/releases/latest';
-  const FALLBACK_VERSION = 'v3.70';
+  const FALLBACK_STRIPPED_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v3.70/LibreLauncher-3.70-stripped-release.apk';
+  const FALLBACK_FULL_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v3.70/LibreLauncher-3.70-full-release.apk';
+  const FALLBACK_NORUNTIME_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v3.70/LibreLauncher-3.70-noruntime-release.apk';
   const FALLBACK_STRIPPED_SIZE = '30.5 MB';
+  const TRANSPARENT_PIXEL = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
 
   // DOM Elements
   const tabButtons = document.querySelectorAll('.nav-tab-btn');
@@ -47,7 +49,7 @@
   function formatMegabytes(bytes) {
     if (!bytes || isNaN(bytes)) return '';
     const mb = bytes / (1024 * 1024);
-    return `${mb.toFixed(1)} MB`;
+    return mb >= 100 ? `${Math.round(mb)} MB` : `${mb.toFixed(1)} MB`;
   }
 
   /**
@@ -111,6 +113,7 @@
    * Updates primary download URL, version text, and variant asset links.
    */
   async function fetchLatestRelease() {
+    if (!primaryDownloadBtn && !variantFull && !variantNoruntime) return;
     try {
       const response = await fetch(GITHUB_REPO_API, {
         headers: {
@@ -123,7 +126,6 @@
       }
 
       const releaseData = await response.json();
-      const tagName = releaseData.tag_name || FALLBACK_VERSION;
       const assets = Array.isArray(releaseData.assets) ? releaseData.assets : [];
 
       // Locate key assets
@@ -132,23 +134,25 @@
       const noRuntimeAsset = assets.find(a => a.name.includes('noruntime') && a.name.endsWith('.apk'));
 
       // Update Primary Stripped Button
-      if (strippedAsset && strippedAsset.browser_download_url) {
-        if (primaryDownloadBtn.href !== strippedAsset.browser_download_url) {
-          primaryDownloadBtn.href = strippedAsset.browser_download_url;
-        }
-        const sizeStr = strippedAsset.size ? formatMegabytes(strippedAsset.size) : FALLBACK_STRIPPED_SIZE;
-        const newText = `Download ${tagName} • ${sizeStr} Stripped APK`;
-        if (downloadBtnText && downloadBtnText.textContent !== newText) {
-          downloadBtnText.textContent = newText;
-        }
-      } else {
-        const fallbackUrl = releaseData.html_url || FALLBACK_RELEASE_URL;
-        if (primaryDownloadBtn.href !== fallbackUrl) {
-          primaryDownloadBtn.href = fallbackUrl;
-        }
-        const newText = `Download ${tagName} • ${FALLBACK_STRIPPED_SIZE} Stripped APK`;
-        if (downloadBtnText && downloadBtnText.textContent !== newText) {
-          downloadBtnText.textContent = newText;
+      if (primaryDownloadBtn) {
+        if (strippedAsset && strippedAsset.browser_download_url) {
+          if (primaryDownloadBtn.href !== strippedAsset.browser_download_url) {
+            primaryDownloadBtn.href = strippedAsset.browser_download_url;
+          }
+          const sizeStr = strippedAsset.size ? formatMegabytes(strippedAsset.size) : FALLBACK_STRIPPED_SIZE;
+          const newText = `Download Lite APK (${sizeStr})`;
+          if (downloadBtnText && downloadBtnText.textContent !== newText) {
+            downloadBtnText.textContent = newText;
+          }
+        } else {
+          const fallbackUrl = releaseData.html_url || FALLBACK_STRIPPED_URL;
+          if (primaryDownloadBtn.href !== fallbackUrl) {
+            primaryDownloadBtn.href = fallbackUrl;
+          }
+          const newText = `Download Lite APK (${FALLBACK_STRIPPED_SIZE})`;
+          if (downloadBtnText && downloadBtnText.textContent !== newText) {
+            downloadBtnText.textContent = newText;
+          }
         }
       }
 
@@ -158,7 +162,7 @@
           variantFull.href = fullAsset.browser_download_url;
         }
         if (fullAsset.size && variantFullSize) {
-          const newSize = `~${formatMegabytes(fullAsset.size)}`;
+          const newSize = formatMegabytes(fullAsset.size);
           if (variantFullSize.textContent !== newSize) {
             variantFullSize.textContent = newSize;
           }
@@ -171,7 +175,7 @@
           variantNoruntime.href = noRuntimeAsset.browser_download_url;
         }
         if (noRuntimeAsset.size && variantNoruntimeSize) {
-          const newSize = `~${formatMegabytes(noRuntimeAsset.size)}`;
+          const newSize = formatMegabytes(noRuntimeAsset.size);
           if (variantNoruntimeSize.textContent !== newSize) {
             variantNoruntimeSize.textContent = newSize;
           }
@@ -179,10 +183,16 @@
       }
 
     } catch (err) {
-      if (primaryDownloadBtn && primaryDownloadBtn.href !== FALLBACK_RELEASE_URL) {
-        primaryDownloadBtn.href = FALLBACK_RELEASE_URL;
+      if (primaryDownloadBtn && primaryDownloadBtn.href !== FALLBACK_STRIPPED_URL) {
+        primaryDownloadBtn.href = FALLBACK_STRIPPED_URL;
       }
-      const fallbackText = `Download ${FALLBACK_VERSION} • ${FALLBACK_STRIPPED_SIZE} Stripped APK`;
+      if (variantFull && variantFull.href !== FALLBACK_FULL_URL) {
+        variantFull.href = FALLBACK_FULL_URL;
+      }
+      if (variantNoruntime && variantNoruntime.href !== FALLBACK_NORUNTIME_URL) {
+        variantNoruntime.href = FALLBACK_NORUNTIME_URL;
+      }
+      const fallbackText = `Download Lite APK (${FALLBACK_STRIPPED_SIZE})`;
       if (downloadBtnText && downloadBtnText.textContent !== fallbackText) {
         downloadBtnText.textContent = fallbackText;
       }
@@ -214,6 +224,9 @@
     if (!lightboxModal) return;
     lightboxModal.classList.remove('active');
     lightboxModal.setAttribute('aria-hidden', 'true');
+    if (lightboxImg) {
+      lightboxImg.src = TRANSPARENT_PIXEL;
+    }
     document.body.style.overflow = '';
   }
 

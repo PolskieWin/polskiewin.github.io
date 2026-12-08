@@ -784,12 +784,13 @@ img {
 .variant-item-title {
   font-weight: 600;
   color: var(--md-sys-color-on-surface);
-  white-space: nowrap;
+  white-space: normal;
 }
 
 .variant-item-desc {
   font-size: 0.76rem;
   color: var(--md-sys-color-on-surface-variant);
+  overflow-wrap: anywhere;
 }
 
 .variant-badge {
@@ -801,6 +802,117 @@ img {
   color: var(--md-sys-color-secondary);
   white-space: nowrap;
   flex-shrink: 0;
+}
+
+/* Mobile-First Hero Download CTA & Collapsible Variants */
+.hero-cta-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  width: 100%;
+  max-width: 480px;
+}
+
+.hero-primary-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 54px;
+  padding: 14px 24px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, var(--md-sys-color-primary), #FFA742);
+  color: var(--md-sys-color-on-primary);
+  font-weight: 800;
+  font-size: 1.02rem;
+  line-height: 1.25;
+  text-align: center;
+  box-shadow: 0 6px 24px rgba(255, 184, 112, 0.35);
+  transition: transform var(--motion-duration-quick) var(--motion-easing),
+              box-shadow var(--motion-duration-quick) var(--motion-easing),
+              filter var(--motion-duration-quick) var(--motion-easing);
+  box-sizing: border-box;
+}
+
+.hero-primary-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(255, 184, 112, 0.5);
+  filter: brightness(1.04);
+}
+
+.hero-primary-cta svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.download-cta-subtitle {
+  font-size: 0.85rem;
+  color: var(--md-sys-color-on-surface-variant);
+  line-height: 1.45;
+  padding: 0 4px;
+}
+
+.apk-variants-details {
+  width: 100%;
+  background: var(--md-sys-color-surface-container);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.apk-variants-summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 16px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface-variant);
+  transition: background var(--motion-duration-quick) var(--motion-easing),
+              color var(--motion-duration-quick) var(--motion-easing);
+  user-select: none;
+}
+
+.apk-variants-summary::-webkit-details-marker {
+  display: none;
+}
+
+.apk-variants-summary:hover {
+  background: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface);
+}
+
+.apk-variants-summary .details-chevron {
+  width: 18px;
+  height: 18px;
+  color: var(--md-sys-color-primary);
+  flex-shrink: 0;
+  transition: transform var(--motion-duration-standard) var(--motion-easing);
+}
+
+.apk-variants-details[open] .apk-variants-summary {
+  border-bottom: 1px solid var(--md-sys-color-outline-subtle);
+  color: var(--md-sys-color-on-surface);
+  background: var(--md-sys-color-surface-container-high);
+}
+
+.apk-variants-details[open] .apk-variants-summary .details-chevron {
+  transform: rotate(180deg);
+}
+
+.apk-variants-panel {
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
 }
 
 /* Release Quick Stats Chips & Hero Spec Pills */
@@ -871,6 +983,12 @@ img {
   height: auto;
   box-sizing: border-box;
   background: var(--md-sys-color-surface-container-high);
+}
+
+.hero-img-wrap picture {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .hero-img-wrap img {
@@ -2100,6 +2218,15 @@ img {
 .subpage-hero .hero-specs-chips,
 .subpage-hero .hero-pills {
   justify-content: center;
+}
+
+.subpage-hero .hero-cta-stack {
+  margin: 24px auto 24px;
+  text-align: left;
+}
+
+.subpage-hero .download-cta-subtitle {
+  text-align: center;
 }
 
 .subpage-cta-row {
