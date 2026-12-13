@@ -16,7 +16,7 @@
   const FALLBACK_STRIPPED_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v3.80/LibreLauncher-3.80-stripped-release.apk';
   const FALLBACK_FULL_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v3.80/LibreLauncher-3.80-full-release.apk';
   const FALLBACK_NORUNTIME_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v3.80/LibreLauncher-3.80-noruntime-release.apk';
-  const FALLBACK_STRIPPED_SIZE = '30.5 MB';
+  const FALLBACK_STRIPPED_SIZE = '27.5 MB';
   const TRANSPARENT_PIXEL = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
 
   // DOM Elements
