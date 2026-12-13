@@ -13,9 +13,9 @@
 
   // Constants & Fallbacks
   const GITHUB_REPO_API = 'https://api.github.com/repos/PolskieWin/libre-launcher/releases/latest';
-  const FALLBACK_STRIPPED_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v3.70/LibreLauncher-3.70-stripped-release.apk';
-  const FALLBACK_FULL_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v3.70/LibreLauncher-3.70-full-release.apk';
-  const FALLBACK_NORUNTIME_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v3.70/LibreLauncher-3.70-noruntime-release.apk';
+  const FALLBACK_STRIPPED_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v3.80/LibreLauncher-3.80-stripped-release.apk';
+  const FALLBACK_FULL_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v3.80/LibreLauncher-3.80-full-release.apk';
+  const FALLBACK_NORUNTIME_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v3.80/LibreLauncher-3.80-noruntime-release.apk';
   const FALLBACK_STRIPPED_SIZE = '30.5 MB';
   const TRANSPARENT_PIXEL = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
 
@@ -113,7 +113,8 @@
    * Updates primary download URL, version text, and variant asset links.
    */
   async function fetchLatestRelease() {
-    if (!primaryDownloadBtn && !variantFull && !variantNoruntime) return;
+    const secondaryLiteLinks = document.querySelectorAll('.js-release-lite-dl');
+    if (!primaryDownloadBtn && !variantFull && !variantNoruntime && secondaryLiteLinks.length === 0) return;
     try {
       const response = await fetch(GITHUB_REPO_API, {
         headers: {
@@ -128,10 +129,20 @@
       const releaseData = await response.json();
       const assets = Array.isArray(releaseData.assets) ? releaseData.assets : [];
 
-      // Locate key assets
-      const strippedAsset = assets.find(a => (a.name.includes('stripped') || a.name === 'LibreLauncher-stripped-release.apk') && a.name.endsWith('.apk'));
-      const fullAsset = assets.find(a => (a.name.includes('full') || a.name.includes('release')) && !a.name.includes('stripped') && !a.name.includes('noruntime') && a.name.endsWith('.apk'));
-      const noRuntimeAsset = assets.find(a => a.name.includes('noruntime') && a.name.endsWith('.apk'));
+      // Locate key release assets (exclude debug builds)
+      const releaseApks = assets.filter(a => a.name && a.name.endsWith('.apk') && !a.name.toLowerCase().includes('debug'));
+      const strippedAsset = releaseApks.find(a => a.name.includes('stripped'));
+      const fullAsset = releaseApks.find(a => (a.name.includes('full') || a.name.includes('release')) && !a.name.includes('stripped') && !a.name.includes('noruntime'));
+      const noRuntimeAsset = releaseApks.find(a => a.name.includes('noruntime'));
+
+      // Update any secondary Lite APK download buttons on the page
+      if (strippedAsset && strippedAsset.browser_download_url) {
+        document.querySelectorAll('.js-release-lite-dl').forEach(el => {
+          if (el.href !== strippedAsset.browser_download_url) {
+            el.href = strippedAsset.browser_download_url;
+          }
+        });
+      }
 
       // Update Primary Stripped Button
       if (primaryDownloadBtn) {
@@ -234,14 +245,13 @@
    * Set up all interactive event listeners.
    */
   function initEventListeners() {
-    // Tab Button Clicks
+    // Tab Button Clicks (only intercept in-page tab buttons with data-tab, never subpage <a> links)
     tabButtons.forEach(btn => {
+      const tab = btn.dataset.tab;
+      if (!tab) return;
       btn.addEventListener('click', (e) => {
         e.preventDefault();
-        const tab = btn.dataset.tab;
-        if (tab) {
-          switchTab(tab, true);
-        }
+        switchTab(tab, true);
       });
     });
 
