@@ -58,6 +58,7 @@
    * @param {boolean} updateHash - whether to modify window.location.hash
    */
   function switchTab(targetTabId, updateHash = true) {
+    if (!tabPanels.length) return;
     const validTabs = ['overview', 'comparison', 'ecosystem'];
     const activeTab = validTabs.includes(targetTabId) ? targetTabId : 'overview';
 
@@ -255,13 +256,15 @@
       });
     });
 
-    // Hash change handling (Back/Forward browser buttons)
-    window.addEventListener('hashchange', () => {
-      const hash = window.location.hash.replace('#', '');
-      if (hash) {
-        switchTab(hash, false);
-      }
-    });
+    // Hash change handling (Back/Forward browser buttons on tabbed home page only)
+    if (tabPanels.length) {
+      window.addEventListener('hashchange', () => {
+        const hash = window.location.hash.replace('#', '');
+        if (hash) {
+          switchTab(hash, false);
+        }
+      });
+    }
 
     // Split-Pill Dropdown Toggle
     if (dropdownToggleBtn && variantMenu) {

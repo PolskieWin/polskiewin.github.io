@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="canonical" href="https://polskiewin.github.io/libre-launcher-v3-90/">
-  <title>Libre Launcher v3.90 — What&apos;s New &amp; Changelog (Android)</title>
-  <meta name="description" content="Explore what&apos;s new in Libre Launcher v3.90 for Android (27.4 MB Lite APK): added 32 monochrome pixel-art icons across Home, Video, Experimental, MobileGlues MultiDraw, and Controls settings.">
-  <meta name="keywords" content="Libre Launcher v3.90, Libre Launcher changelog, Libre Launcher 32 icons, pixel art icons Android launcher, MobileGlues MultiDraw, Minecraft Java Android APK 27.4MB">
+  <link rel="canonical" href="https://polskiewin.github.io/libre-launcher-changelog/">
+  <title>Libre Launcher Changelog (v3.70–v3.90) — Patches &amp; Features</title>
+  <meta name="description" content="Complete Libre Launcher changelog from v3.70 to v3.90 for Android (27.4 MB Lite APK): 32 new pixel-art icons, LibreMobile compatibility layers, Sodium Beta on Turnip, Amethyst theme, MobileGlues v2.0.1, hardened LibrePack backups, and JSON mod scanner upgrades.">
+  <meta name="keywords" content="Libre Launcher changelog, Libre Launcher v3.90, Libre Launcher v3.80, Libre Launcher v3.70, LibreMobile compatibility layers, Sodium Turnip Android, MobileGlues v2.0.1, Minecraft Java Android APK 27.4MB">
   <meta name="theme-color" content="#14110F">
 
-  <meta property="og:title" content="Libre Launcher v3.90 — What&apos;s New &amp; Changelog (Android)">
-  <meta property="og:description" content="Added 32 monochrome pixel-art vector icons across Home, Video, Experimental, MobileGlues MultiDraw, and Controls settings in Libre Launcher v3.90 (27.4 MB Lite APK).">
+  <meta property="og:title" content="Libre Launcher Changelog (v3.70–v3.90) — Patches &amp; Features">
+  <meta property="og:description" content="Every feature, renderer upgrade, security patch, and bugfix added to Libre Launcher from v3.70 through v3.90 (27.4 MB Lite APK).">
   <meta property="og:type" content="article">
-  <meta property="og:url" content="https://polskiewin.github.io/libre-launcher-v3-90/">
+  <meta property="og:url" content="https://polskiewin.github.io/libre-launcher-changelog/">
   <meta property="og:image" content="https://polskiewin.github.io/assets/screenshots/home_hub.jpg">
   <meta property="og:image:width" content="1440">
   <meta property="og:image:height" content="3216">
   <meta property="og:site_name" content="Libre Launcher Android by PolskieWin">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Libre Launcher v3.90 — What&apos;s New &amp; Changelog (Android)">
-  <meta name="twitter:description" content="Added 32 monochrome pixel-art vector icons across Home, Video, Experimental, MobileGlues MultiDraw, and Controls settings in Libre Launcher v3.90 (27.4 MB Lite APK).">
+  <meta name="twitter:title" content="Libre Launcher Changelog (v3.70–v3.90) — Patches &amp; Features">
+  <meta name="twitter:description" content="Every feature, renderer upgrade, security patch, and bugfix added to Libre Launcher from v3.70 through v3.90 (27.4 MB Lite APK).">
   <meta name="twitter:image" content="https://polskiewin.github.io/assets/screenshots/home_hub.jpg">
 
   <link rel="icon" type="image/png" href="/assets/libre-launcher-icon.png">
@@ -36,7 +36,7 @@
     :root{--md-sys-color-surface:#14110F;--md-sys-color-surface-container-lowest:#0E0C0A;--md-sys-color-surface-container-low:#1A1613;--md-sys-color-surface-container:#1F1A17;--md-sys-color-surface-container-high:#2B221C;--md-sys-color-surface-container-highest:#372D26;--md-sys-color-primary:#FFB870;--md-sys-color-on-primary:#4B2800;--md-sys-color-secondary:#E6BE9A;--md-sys-color-on-surface:#EDE0D4;--md-sys-color-on-surface-variant:#D7C2B4;--md-sys-color-outline:#938F99;--md-sys-color-outline-variant:rgba(147,143,153,.22);--md-sys-color-outline-subtle:rgba(147,143,153,.12);--radius-md:16px;--radius-xl:24px;--radius-squircle:28px;--radius-pill:9999px;--motion-easing:cubic-bezier(.2,0,0,1);--motion-duration-quick:180ms;--motion-duration-standard:260ms;--font-main:'Plus Jakarta Sans',system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--font-body:var(--font-main);--font-mono:'JetBrains Mono',SFMono-Regular,Menlo,Monaco,Consolas,monospace}
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     svg{display:inline-block;vertical-align:middle;flex-shrink:0}
-    html,body{width:100%;max-width:100%;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+    html,body{width:100%;max-width:100%;overflow-x:clip;-webkit-tap-highlight-color:transparent;scroll-behavior:smooth}
     html{font-family:var(--font-main);background-color:var(--md-sys-color-surface);color:var(--md-sys-color-on-surface);line-height:1.6;-webkit-font-smoothing:antialiased}
     body{min-height:100vh;display:flex;flex-direction:column;background-color:var(--md-sys-color-surface);background-image:radial-gradient(ellipse 80% 50% at 50% -15%,rgba(255,184,112,.08),transparent 70%),radial-gradient(circle at 10% 85%,rgba(230,190,154,.04),transparent 40%)}
     a{color:inherit;text-decoration:none}
@@ -64,9 +64,10 @@
     .hero-pill-badge .dot{width:8px;height:8px;border-radius:50%;background:var(--md-sys-color-primary);flex-shrink:0}
     .hero-title{font-size:clamp(1.85rem,7.5vw,3.25rem);font-weight:900;line-height:1.15;letter-spacing:-.03em;margin-bottom:20px;color:#FFF;max-width:100%}
     .hero-title .gradient-text{background:linear-gradient(135deg,#FFB870 20%,#E6BE9A 90%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-    .hero-subtitle{font-size:1.05rem;color:var(--md-sys-color-on-surface-variant);margin:0 auto 28px;max-width:640px;line-height:1.65;width:100%}
+    .hero-subtitle{font-size:1.05rem;color:var(--md-sys-color-on-surface-variant);margin:0 auto 28px;max-width:660px;line-height:1.65;width:100%}
     .hero-specs-chips,.hero-pills{display:flex;flex-wrap:wrap;gap:8px;max-width:100%;width:100%;justify-content:center}
-    .spec-chip,.hero-pill{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;min-height:28px;line-height:1.25;border-radius:var(--radius-pill);background:var(--md-sys-color-surface-container-high);border:1px solid var(--md-sys-color-outline-subtle);font-size:.78rem;color:var(--md-sys-color-on-surface-variant)}
+    .spec-chip,.hero-pill{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;min-height:30px;line-height:1.25;border-radius:var(--radius-pill);background:var(--md-sys-color-surface-container-high);border:1px solid var(--md-sys-color-outline-subtle);font-size:.78rem;color:var(--md-sys-color-on-surface-variant);transition:border-color .18s ease,background-color .18s ease}
+    a.spec-chip:hover,a.hero-pill:hover{border-color:rgba(255,184,112,.5);background:var(--md-sys-color-surface-container-highest)}
     .spec-chip strong,.hero-pill strong{color:var(--md-sys-color-primary);font-family:var(--font-mono)}
     .hero-cta-stack{display:flex;flex-direction:column;align-items:stretch;gap:10px;width:100%;max-width:480px;margin:24px auto;text-align:left}
     .hero-primary-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;padding:14px 24px;border-radius:var(--radius-pill);background:linear-gradient(135deg,var(--md-sys-color-primary),#FFA742);color:var(--md-sys-color-on-primary);font-weight:800;font-size:1.02rem;line-height:1.25;text-align:center;box-shadow:0 6px 24px rgba(255,184,112,.35)}
@@ -80,17 +81,20 @@
     .variant-item-title{font-weight:600}
     .variant-item-desc{font-size:.76rem;color:var(--md-sys-color-on-surface-variant)}
     .variant-badge{font-family:var(--font-mono);font-size:.74rem;padding:3px 8px;border-radius:var(--radius-pill);background:var(--md-sys-color-surface-container-highest);color:var(--md-sys-color-secondary);white-space:nowrap;flex-shrink:0}
+    .release-section{scroll-margin-top:116px;padding-top:12px;border-top:1px solid var(--md-sys-color-outline-subtle)}
+    .release-meta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}
+    .release-subsection-title{font-size:1.15rem;font-weight:800;color:var(--md-sys-color-on-surface);margin:28px 0 14px;text-align:center;letter-spacing:-.01em}
     .subpage-cta-row{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px;margin:26px 0 24px}
     .faq-btn{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:var(--radius-pill);font-size:.95rem;font-weight:700}
     .faq-btn-primary{background:linear-gradient(135deg,var(--md-sys-color-primary),#FFA742);color:var(--md-sys-color-on-primary);box-shadow:0 4px 16px rgba(255,184,112,.25)}
     .faq-btn-secondary{background:var(--md-sys-color-surface-container-high);color:var(--md-sys-color-on-surface);border:1px solid var(--md-sys-color-outline-variant)}
-    @media(max-width:960px){.container{padding-inline:14px}.header-wrapper{top:8px;padding:0 10px;margin-bottom:20px}.nav-pill-bar{flex-direction:column;padding:8px 10px;border-radius:var(--radius-xl);gap:8px;width:100%}.nav-top-row{display:flex;align-items:center;justify-content:space-between;width:100%;gap:6px;overflow:hidden}.brand-pill{padding:4px 8px;gap:6px;min-width:0;flex-shrink:1;overflow:hidden}.brand-icon-img{width:20px;height:20px}.brand-name{font-size:.84rem}.brand-badge{font-size:.65rem;padding:1px 5px}.btn-pill-cta{padding:6px 10px;font-size:.78rem;gap:4px}.btn-pill-cta svg{width:14px;height:14px}.nav-tabs.subpage-nav-tabs{width:100%;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;padding:3px}.nav-tabs.subpage-nav-tabs .nav-tab-btn{width:100%;min-width:0;padding:7px 2px;font-size:clamp(.68rem,2.9vw,.82rem);overflow:hidden;text-overflow:ellipsis}}
+    @media(max-width:960px){.container{padding-inline:14px}.header-wrapper{top:8px;padding:0 10px;margin-bottom:20px}.nav-pill-bar{flex-direction:column;padding:8px 10px;border-radius:var(--radius-xl);gap:8px;width:100%}.nav-top-row{display:flex;align-items:center;justify-content:space-between;width:100%;gap:6px;overflow:hidden}.brand-pill{padding:4px 8px;gap:6px;min-width:0;flex-shrink:1;overflow:hidden}.brand-icon-img{width:20px;height:20px}.brand-name{font-size:.84rem}.brand-badge{font-size:.65rem;padding:1px 5px}.btn-pill-cta{padding:6px 10px;font-size:.78rem;gap:4px}.btn-pill-cta svg{width:14px;height:14px}.nav-tabs.subpage-nav-tabs{width:100%;display:flex;align-items:center;justify-content:space-between;gap:2px;padding:3px}.nav-tabs.subpage-nav-tabs .nav-tab-btn{flex:1 1 auto;min-width:0;padding:7px 6px;font-size:clamp(.66rem,2.75vw,.82rem);white-space:nowrap}}
     @media(max-width:768px){.hero-pill-badge{white-space:normal;font-size:.74rem}.hero-title{font-size:1.8rem;min-height:4.14rem}.hero-subtitle{font-size:.98rem;line-height:1.6;margin-bottom:24px}}
     @media(max-width:390px){.header-wrapper{padding:0 6px}.nav-pill-bar{padding:6px 8px}.brand-pill{padding:3px 6px;gap:4px}.brand-name{font-size:.8rem}.brand-badge{display:none}.btn-pill-cta{padding:5px 8px;font-size:.74rem;gap:3px}}
   </style>
 
-  <link rel="preload" as="style" href="../styles.css?v=13" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="../styles.css?v=13"></noscript>
+  <link rel="preload" as="style" href="../styles.css?v=14" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="../styles.css?v=14"></noscript>
 
   <script type="application/ld+json">
   {
@@ -104,10 +108,10 @@
         "applicationCategory": "GameApplication",
         "softwareVersion": "3.90",
         "fileSize": "27.4MB",
-        "url": "https://polskiewin.github.io/libre-launcher-v3-90/",
+        "url": "https://polskiewin.github.io/libre-launcher-changelog/",
         "downloadUrl": "https://github.com/PolskieWin/libre-launcher/releases/download/v3.90/LibreLauncher-3.90-stripped-release.apk",
         "screenshot": "https://polskiewin.github.io/assets/screenshots/home_hub.jpg",
-        "releaseNotes": "Added 32 monochrome pixel-art icons across Home (Discord, dropdown chevron), Video Settings (MobileGlues renderer, Sustained Performance, Alternate Surface, 120Hz Refresh, Telemetry Overlay, Vulkan Driver, VSync, System ANGLE), Experimental Settings (Shader Dumping, Big Core Affinity, Disable CurseForge, CurseForge API Key, System Memory, UBWC), MobileGlues MultiDraw per-function exceptions (all 5 glMultiDraw calls), and Controls Settings (Buttons Transparency, Gyroscope + 5 sub-settings, Controller Key Bindings, Reset Mapping, Joystick Deadzone, Keyboard Panning).",
+        "releaseNotes": "Complete v3.70 to v3.90 changelog: v3.90 adds 32 monochrome pixel-art vector icons across Home, Video, Experimental, MobileGlues MultiDraw, and Controls screens; v3.80 introduces LibreMobile Layers of Compatibility (Layers 1-3), Sodium 0.6.x-0.9.x Beta on Turnip, Material 3 Amethyst theme, MobileGlues v2.0.1, hardened LibrePack backups, TOML/Quilt mod scanner fixes, JNI/Rust leak and 16 KB page fixes, and F-Droid build alignment; v3.70 upgrades the pre-launch mod compatibility scanner to JSONObject parsing with nested META-INF/jars scanning.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -116,15 +120,15 @@
       },
       {
         "@type": "TechArticle",
-        "headline": "Libre Launcher v3.90 — What We Added",
-        "datePublished": "2026-12-13",
-        "dateModified": "2026-12-13",
+        "headline": "Libre Launcher Changelog — Every Feature & Patch from v3.70 to v3.90",
+        "datePublished": "2026-11-21",
+        "dateModified": "2026-12-14",
         "author": {
           "@type": "Person",
           "name": "PolskieWin",
           "url": "https://github.com/PolskieWin"
         },
-        "mainEntityOfPage": "https://polskiewin.github.io/libre-launcher-v3-90/"
+        "mainEntityOfPage": "https://polskiewin.github.io/libre-launcher-changelog/"
       }
     ]
   }
@@ -153,7 +157,7 @@
 
       <div class="nav-tabs subpage-nav-tabs" role="navigation" aria-label="Page Navigation">
         <a href="/" class="nav-tab-btn">Home</a>
-        <a href="/libre-launcher-v3-90/" class="nav-tab-btn active" aria-current="page">v3.90</a>
+        <a href="/libre-launcher-changelog/" class="nav-tab-btn active" aria-current="page">Changelog</a>
         <a href="/minecraft-java-android/" class="nav-tab-btn">Guide</a>
         <a href="/libre-launcher-features/" class="nav-tab-btn">Features</a>
         <a href="/why-libre-launcher/" class="nav-tab-btn">Why Us</a>
@@ -163,35 +167,35 @@
 
   <main class="container subpage-main">
     <section class="subpage-hero">
-      <div class="breadcrumbs"><a href="/">Home</a> &gt; <span>Libre Launcher v3.90</span></div>
+      <div class="breadcrumbs"><a href="/">Home</a> &gt; <span>Changelog (v3.70&ndash;v3.90)</span></div>
       <div>
         <div class="hero-pill-badge">
           <span class="dot"></span>
-          <span>Release v3.90 (versionCode 390) &bull; Android arm64-v8a</span>
+          <span>Complete Release History &bull; v3.70 through v3.90 &bull; Android arm64-v8a</span>
         </div>
       </div>
 
       <h1 class="hero-title">
-        Libre Launcher <span class="gradient-text">v3.90</span><br>
-        Added 32 Pixel-Art Icons
+        Libre Launcher <span class="gradient-text">Changelog</span><br>
+        v3.70 to v3.90
       </h1>
       <p class="hero-subtitle">
-        Complete pixel-art UI parity across every screen: <strong>32 new monochrome vector icons</strong> replacing remaining non-pixel assets (Discord, MobileGlues renderer, dropdown arrows) and filling every missing icon slot in <strong>Video</strong>, <strong>Experimental</strong>, <strong>MultiDraw</strong>, and <strong>Controls</strong> settings.
+        Every feature, renderer upgrade, pixel-art icon overhaul, security hardening, and under-the-hood patch shipped from <strong>v3.70</strong> through <strong>v3.90</strong>&mdash;all on one page.
       </p>
 
       <div class="hero-specs-chips hero-pills">
-        <div class="spec-chip hero-pill">Version: <strong>v3.90 (390)</strong></div>
-        <div class="spec-chip hero-pill">UI Polish: <strong>+32 Pixel Icons</strong></div>
-        <div class="spec-chip hero-pill">Lite APK: <strong>27.4 MB</strong></div>
-        <div class="spec-chip hero-pill">Theme: <strong>Monochrome M3 Vector</strong></div>
+        <a href="#v3-90" class="spec-chip hero-pill">Jump to <strong>v3.90</strong> (+32 Icons)</a>
+        <a href="#v3-80" class="spec-chip hero-pill">Jump to <strong>v3.80</strong> (LibreMobile + Amethyst)</a>
+        <a href="#v3-70" class="spec-chip hero-pill">Jump to <strong>v3.70</strong> (JSON Mod Scanner)</a>
+        <div class="spec-chip hero-pill">Latest Lite APK: <strong>27.4 MB</strong></div>
       </div>
 
       <div class="hero-cta-stack">
         <a href="https://github.com/PolskieWin/libre-launcher/releases/download/v3.90/LibreLauncher-3.90-stripped-release.apk" class="hero-primary-cta" id="primary-download-btn">
           <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/></svg>
-          <span id="download-btn-text">Download v3.90 Lite APK (27.4 MB)</span>
+          <span id="download-btn-text">Download Lite APK (27.4 MB)</span>
         </a>
-        <p class="download-cta-subtitle">Upgrades cleanly in place from v3.80 &bull; Auto-downloads Java runtime</p>
+        <p class="download-cta-subtitle">Latest release: v3.90 (versionCode 390) &bull; Upgrades cleanly in place &bull; Auto-downloads Java</p>
 
         <details class="apk-variants-details">
           <summary class="apk-variants-summary">
@@ -215,15 +219,15 @@
             </a>
             <a href="https://github.com/PolskieWin/libre-launcher/releases/tag/v3.90" target="_blank" rel="noopener noreferrer" class="variant-item">
               <div class="variant-item-left">
-                <span class="variant-item-title">GitHub Release &amp; SHA256SUMS</span>
-                <span class="variant-item-desc">Verify checksums &amp; release assets</span>
+                <span class="variant-item-title">GitHub Releases &amp; SHA256SUMS</span>
+                <span class="variant-item-desc">Verify checksums &amp; browse all release assets</span>
               </div>
               <span class="variant-badge">v3.90</span>
             </a>
             <a href="https://github.com/PolskieWin/libre-launcher/blob/v3_openjdk/CHANGELOG.md" target="_blank" rel="noopener noreferrer" class="variant-item">
               <div class="variant-item-left">
-                <span class="variant-item-title">Full Changelog (CHANGELOG.md)</span>
-                <span class="variant-item-desc">Release history from v2.81 through v3.90</span>
+                <span class="variant-item-title">Raw Changelog (CHANGELOG.md)</span>
+                <span class="variant-item-desc">Full release archive from v2.81 through v3.90</span>
               </div>
               <span class="variant-badge">GitHub</span>
             </a>
@@ -232,10 +236,20 @@
       </div>
     </section>
 
-    <section class="subpage-section">
+    <!-- ===================================================================== -->
+    <!-- v3.90 -->
+    <!-- ===================================================================== -->
+    <section id="v3-90" class="subpage-section release-section">
       <div class="section-header">
-        <span class="section-tag">32 New Icons</span>
-        <h2 class="section-title">Everything New in Libre Launcher v3.90</h2>
+        <span class="section-tag">v3.90 &bull; 2026-12-13 &bull; Latest</span>
+        <h2 class="section-title">v3.90 &mdash; Added 32 Pixel-Art Icons &amp; UI Parity</h2>
+        <div class="release-meta-row">
+          <span class="spec-chip">versionCode: <strong>390</strong></span>
+          <span class="spec-chip">Lite APK: <strong>27.4 MB</strong></span>
+          <span class="spec-chip">Full APK: <strong>97.1 MB</strong></span>
+          <span class="spec-chip">No-Runtime: <strong>27.2 MB</strong></span>
+          <a href="https://github.com/PolskieWin/libre-launcher/releases/tag/v3.90" target="_blank" rel="noopener noreferrer" class="spec-chip">GitHub Release: <strong>v3.90</strong></a>
+        </div>
       </div>
 
       <div class="features-grid">
@@ -244,7 +258,7 @@
             <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
           </div>
           <h3 class="feature-title">Home Screen Pixel Parity (2 Icons)</h3>
-          <p class="feature-body">Replaced the smooth curved Discord vector with a crisp monochrome pixel-art Discord icon (<code>ic_px_discord</code>) and updated the instance dropdown chevron (<code>ic_px_spinner_arrow</code> &amp; <code>spinner_arrow</code>) so every home button matches.</p>
+          <p class="feature-body">Replaced the smooth curved Discord logo with a monochrome pixel-art Discord vector (<code>ic_px_discord</code> via <code>ic_social_media.xml</code>) and converted the instance dropdown chevron (<code>ic_px_spinner_arrow</code> and <code>spinner_arrow.xml</code>) to crisp pixel art across portrait and landscape layouts.</p>
           <span class="feature-metric-pill">Discord + Dropdown Arrow</span>
         </article>
 
@@ -253,8 +267,8 @@
             <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 1.99-.9 1.99-2L23 5c0-1.1-.9-2-2-2zm0 14H3V5h18v12z"/></svg>
           </div>
           <h3 class="feature-title">Video Settings Overhaul (8 Icons)</h3>
-          <p class="feature-body">Replaced the 92 KB non-pixel MobileGlues PNG with a monochrome pixel-art slime cube vector (<code>ic_px_mg_renderer</code>), plus new icons for Sustained Performance, Alternate Surface, Force 120Hz, Telemetry Overlay, Vulkan Driver, VSync, and System ANGLE.</p>
-          <span class="feature-metric-pill">MobileGlues + Video Prefs</span>
+          <p class="feature-body">Replaced the 92 KB non-pixel MobileGlues raster PNG with a monochrome pixel-art slime cube vector (<code>ic_px_mg_renderer</code>), and added pixel icons for Sustained Performance, Alternate Surface, Force 120Hz / High Refresh Rate, Performance Telemetry Overlay, Vulkan Driver, Force VSync, Use ANGLE (<code>ic_px_mg_angle</code>), and System ANGLE.</p>
+          <span class="feature-metric-pill">MobileGlues + All Video Prefs</span>
         </article>
 
         <article class="feature-card">
@@ -262,7 +276,7 @@
             <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M7 2v2h1v14a4 4 0 0 0 8 0V4h1V2H7zm4 14a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm2-4a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg>
           </div>
           <h3 class="feature-title">Experimental Settings (6 Icons)</h3>
-          <p class="feature-body">Added crisp pixel icons for every Experimental preference: Shader Dumping, Big Core Affinity, Disable CurseForge (pixel anvil with cross-out), CurseForge API Key, Freedreno System Memory, and UBWC Workaround.</p>
+          <p class="feature-body">Filled every missing icon slot in Experimental preferences: Shader Dumping, Big Core Affinity, Disable CurseForge (pixel anvil + cross-out), CurseForge API Key, Freedreno System Memory, and UBWC Compression Workaround.</p>
           <span class="feature-metric-pill">100% Experimental Covered</span>
         </article>
 
@@ -271,7 +285,7 @@
             <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M3 3h8v8H3V3zm10 0h8v8h-8V3zM3 13h8v8H3v-8zm10 0h8v8h-8v-8z"/></svg>
           </div>
           <h3 class="feature-title">MobileGlues MultiDraw Rows (5 Icons)</h3>
-          <p class="feature-body">Added dedicated, semantically distinct pixel icons wired directly into <code>MobileGluesMultidrawFragment</code> for all 5 per-function exceptions: <code>glMultiDrawArrays</code>, <code>Elements</code>, <code>ElementsBaseVertex</code>, <code>ArraysIndirect</code>, and <code>ElementsIndirect</code>.</p>
+          <p class="feature-body">Wired 5 semantically distinct pixel icons into <code>MobileGluesMultidrawFragment.kt</code> for every per-function exception row: <code>glMultiDrawArrays</code>, <code>glMultiDrawElements</code>, <code>glMultiDrawElementsBaseVertex</code>, <code>glMultiDrawArraysIndirect</code>, and <code>glMultiDrawElementsIndirect</code>.</p>
           <span class="feature-metric-pill">All 5 glMultiDraw* Calls</span>
         </article>
 
@@ -280,7 +294,7 @@
             <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M21 6H3c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-10 7H8v3H6v-3H3v-2h3V8h2v3h3v2zm4.5 2c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm4-3c-.83 0-1.5-.67-1.5-1.5S18.67 9 19.5 9s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
           </div>
           <h3 class="feature-title">Controls &amp; Gyroscope Settings (11 Icons)</h3>
-          <p class="feature-body">Filled every missing icon in Controls: Buttons Transparency, Gyroscope + all 5 Gyro sub-settings (Sensitivity, Sample Rate, Smoothing, Invert X/Y), Controller Key Bindings, Reset Controller Mapping, Joystick Deadzone, and Keyboard Panning.</p>
+          <p class="feature-body">Completed Controls UI parity with pixel icons for Buttons Transparency, Gyroscope, all 5 Gyroscope sub-settings (Sensitivity, Sample Rate, Smoothing, Invert X Axis, Invert Y Axis), Controller Key Bindings, Reset Controller Mapping, Joystick Deadzone Scale, and Keyboard Panning.</p>
           <span class="feature-metric-pill">Controls + 5 Gyro Icons</span>
         </article>
 
@@ -288,30 +302,145 @@
           <div class="feature-icon-wrapper">
             <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
           </div>
-          <h3 class="feature-title">Theme-Aware &amp; Lighter Assets</h3>
-          <p class="feature-body">All 32 icons are pure monochrome Android Vector Drawables bound to <code>?attr/colorOnSurface</code> so they adapt cleanly across Copper, Amethyst, Dark, and Light themes—while deleting legacy raster assets trimmed APK size down to <strong>27.4 MB</strong> Lite.</p>
-          <span class="feature-metric-pill">27.4 MB Lite &bull; 97.1 MB Full</span>
+          <h3 class="feature-title">Asset Cleanup &amp; v3.90 Sync</h3>
+          <p class="feature-body">All 32 new icons use theme-aware monochrome vector drawables (<code>?attr/colorOnSurface</code>) so they adapt cleanly across Copper, Amethyst, Dark, and Light themes. Deleted obsolete <code>ic_mg_renderer.png</code> (92 KB) and <code>ic_discord.xml</code>, synced <code>versionCode 390</code>, F-Droid metadata, and <code>LibreMobile-3.90</code> OpenGL/Vulkan F3 branding.</p>
+          <span class="feature-metric-pill">-92 KB Raster Bloat Removed</span>
         </article>
       </div>
     </section>
 
-    <section class="subpage-section">
+    <!-- ===================================================================== -->
+    <!-- v3.80 -->
+    <!-- ===================================================================== -->
+    <section id="v3-80" class="subpage-section release-section">
       <div class="section-header">
-        <span class="section-tag">Release History</span>
-        <h2 class="section-title">Built on Top of v3.80</h2>
+        <span class="section-tag">v3.80 &bull; 2026-12-13</span>
+        <h2 class="section-title">v3.80 &mdash; LibreMobile Compatibility Layers, Amethyst Theme &amp; Hardening</h2>
+        <div class="release-meta-row">
+          <span class="spec-chip">versionCode: <strong>380</strong></span>
+          <span class="spec-chip">Sodium 0.6&ndash;0.9: <strong>Beta (Turnip)</strong></span>
+          <span class="spec-chip">Theme: <strong>Copper + Amethyst</strong></span>
+          <span class="spec-chip">Renderer: <strong>LibreMobile + MG v2.0.1</strong></span>
+          <a href="https://github.com/PolskieWin/libre-launcher/releases/tag/v3.80" target="_blank" rel="noopener noreferrer" class="spec-chip">GitHub Release: <strong>v3.80</strong></a>
+        </div>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3 class="feature-title">LibreMobile Layers of Compatibility (L1&ndash;L3)</h3>
+          <p class="feature-body"><strong>Layer 1:</strong> Pure C++ <code>libremobile_caps.h</code> atomic <code>uint64_t</code> capability bitmask (TBDR compute memory barriers, split/nearest multisample FBO blit fallback, clamped wide line widths, polygon offset depth-bias fix, core profile 330 guard, safe DSA ignore). <strong>Layer 2:</strong> Declarative <code>compat/list.txt</code> mod profile engine (<code>MOD_ID</code>, <code>FILENAME</code>, <code>SYS_PROP</code> for Fabric/Quilt/Forge/NeoForge) with strict env-key allowlisting and optional privacy-safe <a href="/compat/list.txt" style="color: var(--md-sys-color-primary); text-decoration: underline;">OTA mirror sync</a>. <strong>Layer 3:</strong> W^X-safe native/FFmpeg <code>PATH</code> shim for recording mods and desktop AWT stub flagging.</p>
+          <span class="feature-metric-pill">3-Layer Compat Architecture</span>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9c.83 0 1.5-.67 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-.99 0-.83.67-1.5 1.5-1.5H16c2.76 0 5-2.24 5-5 0-4.42-4.03-8-9-8zm-5.5 9c-.83 0-1.5-.67-1.5-1.5S5.67 9 6.5 9 8 9.67 8 10.5 7.33 12 6.5 12zm3-4C8.67 8 8 7.33 8 6.5S8.67 5 9.5 5s1.5.67 1.5 1.5S10.33 8 9.5 8zm5 0c-.83 0-1.5-.67-1.5-1.5S13.67 5 14.5 5s1.5.67 1.5 1.5S15.33 8 14.5 8zm3 4c-.83 0-1.5-.67-1.5-1.5S16.67 9 17.5 9s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+          </div>
+          <h3 class="feature-title">Material 3 Amethyst Theme &amp; MobileGlues v2.0.1</h3>
+          <p class="feature-body">Added the brand-new <strong>Amethyst</strong> Material 3 light/dark palette overlay alongside Copper, added pixel icons for cache clearing and LibrePack instance selection, and upgraded bundled <code>libmobileglues.so</code> to <strong>MobileGlues v2.0.1</strong> across all flavors including <code>stripped</code>.</p>
+          <span class="feature-metric-pill">Copper + Amethyst &bull; MG v2.0.1</span>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg>
+          </div>
+          <h3 class="feature-title">Sodium 0.6.x&ndash;0.9.x Beta &amp; Dual F3 Branding</h3>
+          <p class="feature-body">Promoted <strong>Sodium 0.6.x&ndash;0.9.x</strong> (Minecraft 1.21.x &amp; 26.2&ndash;26.4+) from Experimental to <strong>Beta</strong> on Adreno / Snapdragon Turnip (Iris shaderpacks remain Experimental). Added thread-safe OpenGL <code>glGetString</code> and native Vulkan <code>vkGetPhysicalDeviceProperties</code>/<code>2</code> F3 branding.</p>
+          <span class="feature-metric-pill">Sodium Beta &bull; GL + Vulkan F3</span>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M20 6h-8l-2-2H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H4V8h16v10z"/></svg>
+          </div>
+          <h3 class="feature-title">Hardened LibrePack (.librepack) Security</h3>
+          <p class="feature-body">Exports now use atomic temp-file writes with symlink cycle and escape guards. Imports enforce canonical Zip-Slip path validation, metadata overwrite checks, zip-bomb size caps, failed-import rollback, concurrent tap guards, and live instance selector summary updates.</p>
+          <span class="feature-metric-pill">Atomic &amp; Zip-Slip Safe</span>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M20.5 11H19V7c0-1.1-.9-2-2-2h-4V3.5C13 2.12 11.88 1 10.5 1S8 2.12 8 3.5V5H4c-1.1 0-1.99.9-1.99 2v3.8H3.5c1.49 0 2.7 1.21 2.7 2.7s-1.21 2.7-2.7 2.7H2V20c0 1.1.9 2 2 2h3.8v-1.5c0-1.49 1.21-2.7 2.7-2.7 1.49 0 2.7 1.21 2.7 2.7V22H17c1.1 0 2-.9 2-2v-4h1.5c1.38 0 2.5-1.12 2.5-2.5s-1.12-2.5-2.5-2.5z"/></svg>
+          </div>
+          <h3 class="feature-title">Forge/NeoForge TOML &amp; Quilt Scanner Fixes</h3>
+          <p class="feature-body">Respected <code>mandatory = false</code> and <code>type = "optional"</code>/incompatible TOML dependencies so optional integrations (JEI, Jade) stop raising false alerts. Fixed Quilt version parsing from <code>quilt_loader</code>, native C JSON bounds/escaping, and Rust Deflate EOF decoding &amp; manifest size limits.</p>
+          <span class="feature-metric-pill">Fabric &bull; Quilt &bull; NeoForge</span>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+          </div>
+          <h3 class="feature-title">CI &amp; F-Droid Build Pipeline Alignment</h3>
+          <p class="feature-body">Fixed GitHub Actions Rust <code>libre_controls</code> build, Mesa/Turnip/GL4ES AAR bundling, and versioned APK output collection; synced static <code>versionCode</code>, <code>arm64-v8a</code> <code>noruntime</code> ABI filter, pinned Rust 1.85.0 with NDK API 23 linking, <code>LGPL-3.0-only</code> SPDX metadata, and automated <code>bump.sh</code> F-Droid sync.</p>
+          <span class="feature-metric-pill">F-Droid MR #58168 Ready</span>
+        </article>
+      </div>
+
+      <h3 class="release-subsection-title">v3.80 Stability, JNI, Rust &amp; Android Patches</h3>
+      <ol class="guide-steps-list">
+        <li class="guide-step-card">
+          <div class="guide-step-content">
+            <h3>JNI, Rust Telemetry &amp; Android 15/16 16 KB Page Fixes</h3>
+            <p>Fixed mutex races and <code>extern "C" JNI_OnLoad</code> in <code>mobileglues_info_getter.cpp</code>, fixed self-interposition fallback in <code>libremobile.cpp</code>, eliminated 10-second <code>AThermalManager</code> and <code>dlopen</code> leaks in native C/Rust telemetry, and switched Rust RSS math to live <code>getpagesize()</code> for Android 15+ 16 KB page devices.</p>
+          </div>
+        </li>
+        <li class="guide-step-card">
+          <div class="guide-step-content">
+            <h3>Renderer State, Classpath &amp; Launch Safety</h3>
+            <p>Refreshed renderer state after compatibility auto-switches, tightened stripped-mode modern fallbacks, added LibreMobile preference to non-stripped Sodium fallback, prevented missing classpath JARs from still being passed to the JVM, guarded null runtime/instance/version metadata, and reported live <code>BuildConfig.VERSION_NAME</code> as <code>launcher_version</code>.</p>
+          </div>
+        </li>
+        <li class="guide-step-card">
+          <div class="guide-step-content">
+            <h3>Permissions, Assets &amp; UI Polish</h3>
+            <p>Fixed Android 6&ndash;12 microphone permission visibility and post-denial state, stopped <code>noruntime</code> builds from wiping Caciocavallo assets, replaced hardcoded driver indices with dynamic <code>BuiltinDriver</code> lookup, cleaned experimental strings, and added official <code>@librelauncher</code> TikTok links.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- v3.70 -->
+    <!-- ===================================================================== -->
+    <section id="v3-70" class="subpage-section release-section">
+      <div class="section-header">
+        <span class="section-tag">v3.70 &bull; 2026-11-21</span>
+        <h2 class="section-title">v3.70 &mdash; JSON Pre-Boot Mod Compatibility Scanner</h2>
+        <div class="release-meta-row">
+          <span class="spec-chip">versionCode: <strong>370</strong></span>
+          <span class="spec-chip">Focus: <strong>Pre-Boot Mod Scanner</strong></span>
+          <a href="https://github.com/PolskieWin/libre-launcher/releases/tag/v3.70" target="_blank" rel="noopener noreferrer" class="spec-chip">GitHub Release: <strong>v3.70</strong></a>
+        </div>
       </div>
 
       <ol class="guide-steps-list">
         <li class="guide-step-card">
           <div class="guide-step-content">
-            <h3>v3.90 — Complete Pixel-Art UI Parity</h3>
-            <p>Added 32 crisp pixel-art icons across Home, Video, Experimental, MultiDraw, and Controls screens; synced <code>versionCode 390</code>, F-Droid metadata, and <code>LibreMobile-3.90</code> F3 branding.</p>
+            <h3>Structured JSON Manifest Parsing (<code>org.json.JSONObject</code>)</h3>
+            <p>Upgraded the pre-launch mod compatibility scanner from ad-hoc string scanning to proper <code>org.json.JSONObject</code> parsing for reliable <code>fabric.mod.json</code> and metadata inspection.</p>
           </div>
         </li>
         <li class="guide-step-card">
           <div class="guide-step-content">
-            <h3>Includes All v3.80 Engine Upgrades</h3>
-            <p>Includes LibreMobile Layers of Compatibility, Sodium 0.6.x&ndash;0.9.x Beta on Turnip, Material 3 Amethyst theme, MobileGlues v2.0.1, and hardened <code>.librepack</code> backups. <a href="/libre-launcher-v3-80/" style="color: var(--md-sys-color-primary); text-decoration: underline;">View v3.80 notes</a>.</p>
+            <h3>Dependency Key &amp; Version-Range Resolution Fix</h3>
+            <p>Fixed dependency extraction to cleanly isolate dependency keys and separate SemVer version range constraints, eliminating false-positive compatibility mismatches before launch.</p>
+          </div>
+        </li>
+        <li class="guide-step-card">
+          <div class="guide-step-content">
+            <h3>Nested JAR Scanning (<code>META-INF/jars/</code>)</h3>
+            <p>Added recursive inspection of nested <code>META-INF/jars/</code> archives so bundled Fabric API submodules and Jar-in-Jar libraries are automatically recognized as installed.</p>
+          </div>
+        </li>
+        <li class="guide-step-card">
+          <div class="guide-step-content">
+            <h3>Built-In Runtime Dependency Exclusions</h3>
+            <p>Excluded built-in runtime providers (<code>fabricloader</code>, <code>minecraft</code>, <code>java</code>, <code>fabric-api-base</code>, <code>modmenu</code>) from missing-dependency warnings so clean modpacks boot without noise.</p>
           </div>
         </li>
       </ol>
@@ -321,6 +450,7 @@
           <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/></svg>
           <span>Download v3.90 Lite APK (27.4 MB)</span>
         </a>
+        <a href="https://github.com/PolskieWin/libre-launcher/blob/v3_openjdk/CHANGELOG.md" target="_blank" rel="noopener noreferrer" class="faq-btn faq-btn-secondary">Older Releases (v2.81&ndash;v3.60)</a>
         <a href="/minecraft-java-android/" class="faq-btn faq-btn-secondary">Read Setup Guide</a>
         <a href="/" class="faq-btn faq-btn-secondary">Back to Home</a>
       </div>
@@ -336,7 +466,7 @@
         </div>
         <div class="footer-links">
           <a href="/" class="footer-link-pill">Home</a>
-          <a href="/libre-launcher-v3-90/" class="footer-link-pill">What&apos;s New v3.90</a>
+          <a href="/libre-launcher-changelog/" class="footer-link-pill">Changelog (v3.70&ndash;v3.90)</a>
           <a href="/libre-launcher-vs-pojavlauncher/" class="footer-link-pill">vs PojavLauncher</a>
           <a href="/minecraft-java-android/" class="footer-link-pill">Setup Guide</a>
           <a href="/libre-launcher-features/" class="footer-link-pill">Features</a>
@@ -352,7 +482,7 @@
     </div>
   </footer>
 
-  <script src="../app.js?v=11" defer></script>
+  <script src="../app.js?v=12" defer></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5a9eb8c618674fe9803bcbbfe78318b9"}'></script>
 </body>
 </html>

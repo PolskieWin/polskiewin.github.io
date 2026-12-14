@@ -2444,19 +2444,19 @@ img {
 @media (max-width: 960px) {
   .nav-tabs.subpage-nav-tabs {
     width: 100%;
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     gap: 2px;
     padding: 3px;
   }
 
   .nav-tabs.subpage-nav-tabs .nav-tab-btn {
-    width: 100%;
+    flex: 1 1 auto;
     min-width: 0;
-    padding: 7px 2px;
-    font-size: clamp(0.68rem, 2.9vw, 0.82rem);
-    overflow: hidden;
-    text-overflow: ellipsis;
+    padding: 7px 6px;
+    font-size: clamp(0.66rem, 2.75vw, 0.82rem);
+    white-space: nowrap;
   }
 }
 
