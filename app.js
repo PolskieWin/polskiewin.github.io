@@ -13,10 +13,10 @@
 
   // Constants & Fallbacks
   const GITHUB_REPO_API = 'https://api.github.com/repos/PolskieWin/libre-launcher/releases/latest';
-  const FALLBACK_STRIPPED_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v3.90/LibreLauncher-3.90-stripped-release.apk';
-  const FALLBACK_FULL_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v3.90/LibreLauncher-3.90-full-release.apk';
-  const FALLBACK_NORUNTIME_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v3.90/LibreLauncher-3.90-noruntime-release.apk';
-  const FALLBACK_STRIPPED_SIZE = '27.4 MB';
+  const FALLBACK_STRIPPED_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v4.00/LibreLauncher-4.00-stripped-release.apk';
+  const FALLBACK_FULL_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v4.00/LibreLauncher-4.00-full-release.apk';
+  const FALLBACK_NORUNTIME_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v4.00/LibreLauncher-4.00-noruntime-release.apk';
+  const FALLBACK_STRIPPED_SIZE = '33.7 MB';
   const TRANSPARENT_PIXEL = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
 
   // DOM Elements
@@ -49,7 +49,7 @@
   function formatMegabytes(bytes) {
     if (!bytes || isNaN(bytes)) return '';
     const mb = bytes / (1024 * 1024);
-    return mb >= 100 ? `${Math.round(mb)} MB` : `${mb.toFixed(1)} MB`;
+    return `${mb.toFixed(1)} MB`;
   }
 
   /**

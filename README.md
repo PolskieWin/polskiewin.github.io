@@ -12,7 +12,8 @@ Official production website for **Libre Launcher (Android)** — the open-source
 
 ## Pages
 - **Home**: [https://polskiewin.github.io/](https://polskiewin.github.io/) (`index.html`)
-- **Changelog (v3.70–v3.90)**: [https://polskiewin.github.io/libre-launcher-changelog/](https://polskiewin.github.io/libre-launcher-changelog/) (`libre-launcher-changelog/index.html`)
+- **Changelog (v3.70–v4.00)**: [https://polskiewin.github.io/libre-launcher-changelog/](https://polskiewin.github.io/libre-launcher-changelog/) (`libre-launcher-changelog/index.html`)
+- **LibreLauncher vs Copper Launcher**: [https://polskiewin.github.io/libre-launcher-vs-copper-launcher/](https://polskiewin.github.io/libre-launcher-vs-copper-launcher/) (`libre-launcher-vs-copper-launcher/index.html`)
 - **Launcher Download**: [https://polskiewin.github.io/libre-launcher/](https://polskiewin.github.io/libre-launcher/) (`libre-launcher/index.html`)
 - **Android Setup Guide**: [https://polskiewin.github.io/minecraft-java-android/](https://polskiewin.github.io/minecraft-java-android/) (`minecraft-java-android/index.html`)
 - **Features**: [https://polskiewin.github.io/libre-launcher-features/](https://polskiewin.github.io/libre-launcher-features/) (`libre-launcher-features/index.html`)
