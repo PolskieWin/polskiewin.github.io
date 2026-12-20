@@ -111,7 +111,7 @@
         "url": "https://polskiewin.github.io/libre-launcher-changelog/",
         "downloadUrl": "https://github.com/PolskieWin/libre-launcher/releases/download/v4.20/LibreLauncher-4.20-stripped-release.apk",
         "screenshot": "https://polskiewin.github.io/assets/screenshots/home_hub.jpg",
-        "releaseNotes": "Complete v3.70 to v4.20 changelog: v4.20 adds per-instance resolution settings, custom recorder resolution/FPS/bitrate controls, in-process OpenSL ES/AAudio internal audio tee (no screenshare prompt), low-storage auto-stop, and upgraded PrebootScanner mod conflict checker; v4.10 adds internal AAC-LC game audio, live stretch resolution recording, off-heap Rust Replay Buffer, Rust parallel SHA verifier and Zip-Slip-safe manifest parser, unified Recorder panel, clean static telemetry pill, and 3-APK CI reducing Full APK to 79.9 MB; v4.00 adds native Rust multi-threaded downloader and parallel archive extractor, Minecraft 26.4.1 Maven JNA .aar 404 fix, live custom stretch resolution with stretched touch mapping, zero-watermark 60 FPS MediaProjection recorder, MobileGlues v2.0.1.1, Mesa 26.3, ANGLE, SFPEW, LibreMobile v4.00 for MediaTek Mali and Snapdragon Adreno, uncapped F3 FPS/1% low swap-buffer hooks, Basalt and Lapis Material 3 themes, auto GPU renderer detection, stripped LTW swap, and native EGL null-check fallback guard; v3.90 adds 32 pixel-art icons; v3.80 introduces LibreMobile compatibility layers and Amethyst theme; v3.70 upgrades the JSON mod compatibility scanner.",
+        "releaseNotes": "Complete v3.70 to v4.20 changelog: v4.20 adds per-instance resolution settings, custom recorder resolution/FPS/bitrate controls, in-process OpenSL ES/AAudio internal audio tee default (no screenshare prompt) plus optional Android Built-in AudioPlaybackCapture button (fewer bugs, lower delay), low-storage auto-stop, and upgraded PrebootScanner mod conflict checker; v4.10 adds internal AAC-LC game audio, live stretch resolution recording, off-heap Rust Replay Buffer, Rust parallel SHA verifier and Zip-Slip-safe manifest parser, unified Recorder panel, clean static telemetry pill, and 3-APK CI reducing Full APK to 79.9 MB; v4.00 adds native Rust multi-threaded downloader and parallel archive extractor, Minecraft 26.4.1 Maven JNA .aar 404 fix, live custom stretch resolution with stretched touch mapping, zero-watermark 60 FPS MediaProjection recorder, MobileGlues v2.0.1.1, Mesa 26.3, ANGLE, SFPEW, LibreMobile v4.00 for MediaTek Mali and Snapdragon Adreno, uncapped F3 FPS/1% low swap-buffer hooks, Basalt and Lapis Material 3 themes, auto GPU renderer detection, stripped LTW swap, and native EGL null-check fallback guard; v3.90 adds 32 pixel-art icons; v3.80 introduces LibreMobile compatibility layers and Amethyst theme; v3.70 upgrades the JSON mod compatibility scanner.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -277,9 +277,9 @@
           <div class="feature-icon-wrapper">
             <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 3v9.28a4.39 4.39 0 0 0-1.5-.28C8.01 12 6 14.01 6 16.5S8.01 21 10.5 21c2.31 0 4.2-1.75 4.45-4H15V6h4V3h-7z"/></svg>
           </div>
-          <h3 class="feature-title">OpenSL ES / AAudio Internal Audio Tee</h3>
-          <p class="feature-body">Captures internal game audio in-process inside <code>libopenal.so</code> via a lock-free <code>audio_tee.c</code> ring buffer (OpenSL ES default with AAudio fallback)&mdash;eliminating the Android screenshare/<code>MediaProjection</code> permission prompt and foreground service requirement.</p>
-          <span class="feature-metric-pill">Zero Screenshare Prompt</span>
+          <h3 class="feature-title">OpenSL Audio Tee + Android Built-in Option</h3>
+          <p class="feature-body">Uses an in-process <code>libopenal.so</code> OpenSL ES / AAudio ring buffer (<code>audio_tee.c</code>) by default&mdash;no screenshare prompt and zero mic. Because OpenSL may add slight audio delay, the Recorder panel also includes an optional <strong>Android Built-in</strong> (<code>AudioPlaybackCapture</code>) button for fewer bugs and lower delay.</p>
+          <span class="feature-metric-pill">OpenSL Default &bull; Android Opt-In</span>
         </article>
 
         <article class="feature-card">
