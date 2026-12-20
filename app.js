@@ -13,9 +13,9 @@
 
   // Constants & Fallbacks
   const GITHUB_REPO_API = 'https://api.github.com/repos/PolskieWin/libre-launcher/releases/latest';
-  const FALLBACK_STRIPPED_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v4.10/LibreLauncher-4.10-stripped-release.apk';
-  const FALLBACK_FULL_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v4.10/LibreLauncher-4.10-full-release.apk';
-  const FALLBACK_NORUNTIME_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v4.10/LibreLauncher-4.10-noruntime-release.apk';
+  const FALLBACK_STRIPPED_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v4.20/LibreLauncher-4.20-stripped-release.apk';
+  const FALLBACK_FULL_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v4.20/LibreLauncher-4.20-full-release.apk';
+  const FALLBACK_NORUNTIME_URL = 'https://github.com/PolskieWin/libre-launcher/releases/download/v4.20/LibreLauncher-4.20-noruntime-release.apk';
   const FALLBACK_STRIPPED_SIZE = '33.9 MB';
   const TRANSPARENT_PIXEL = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
 
