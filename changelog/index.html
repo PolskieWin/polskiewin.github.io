@@ -4,27 +4,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Libre Launcher v4.30 Changelog — Android APK Updates</title>
-<meta name="description" content="Release notes for Libre Launcher v4.30 on Android by PolskieWin: themed widgets, LibreGL option, expanded mod rules, and earlier version history.">
+<meta name="description" content="Release notes for Libre Launcher v4.30 on Android by PolskieWin: touch sync fix, control editor overhaul, lockable menu button, LibreGL option, and themed widgets.">
 <link rel="canonical" href="https://polskiewin.github.io/changelog/">
 <meta name="author" content="PolskieWin">
 <meta name="theme-color" content="#16110d">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Libre Launcher">
 <meta property="og:title" content="Libre Launcher v4.30 Changelog — Android APK Updates">
-<meta property="og:description" content="Release notes for Libre Launcher v4.30 on Android by PolskieWin: themed widgets, LibreGL option, expanded mod rules, and earlier version history.">
+<meta property="og:description" content="Release notes for Libre Launcher v4.30 on Android by PolskieWin: touch sync fix, control editor overhaul, lockable menu button, LibreGL option, and themed widgets.">
 <meta property="og:url" content="https://polskiewin.github.io/changelog/">
 <meta property="og:image" content="https://polskiewin.github.io/assets/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Libre Launcher v4.30 Changelog — Android APK Updates">
-<meta name="twitter:description" content="Release notes for Libre Launcher v4.30 on Android by PolskieWin: themed widgets, LibreGL option, expanded mod rules, and earlier version history.">
+<meta name="twitter:description" content="Release notes for Libre Launcher v4.30 on Android by PolskieWin: touch sync fix, control editor overhaul, lockable menu button, LibreGL option, and themed widgets.">
 <meta name="twitter:image" content="https://polskiewin.github.io/assets/og-card.png">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/assets/libre-launcher-icon.png">
 <link rel="stylesheet" href="/styles.css?v=23">
 <script>document.documentElement.className='js'</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Libre Launcher for Android","applicationCategory":"GameApplication","operatingSystem":"Android 8.0+","softwareVersion":"4.30","fileSize":"33.9MB","url":"https://polskiewin.github.io/changelog/","author":{"@type":"Person","name":"PolskieWin","url":"https://github.com/PolskieWin"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Libre Launcher for Android","applicationCategory":"GameApplication","operatingSystem":"Android 8.0+","softwareVersion":"4.30","fileSize":"34.4MB","url":"https://polskiewin.github.io/changelog/","author":{"@type":"Person","name":"PolskieWin","url":"https://github.com/PolskieWin"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -48,7 +48,7 @@
 
 <section class="section"><div class="wrap">
 <div class="card reveal" style="margin-bottom:14px;max-width:860px"><h3>Latest builds (v4.30)</h3>
-<ul><li><a href="https://github.com/PolskieWin/libre-launcher/releases/download/v4.30/LibreLauncher-4.30-stripped-release.apk">Lite APK</a> · 33.9 MB</li><li><a href="https://github.com/PolskieWin/libre-launcher/releases/download/v4.30/LibreLauncher-4.30-full-release.apk">Full APK</a> · 80.0 MB</li><li><a href="https://github.com/PolskieWin/libre-launcher/releases/download/v4.30/LibreLauncher-4.30-noruntime-release.apk">No-runtime APK</a> · 33.6 MB</li></ul>
+<ul><li><a href="https://github.com/PolskieWin/libre-launcher/releases/download/v4.30/LibreLauncher-4.30-stripped-release.apk">Lite APK</a> · 34.4 MB</li><li><a href="https://github.com/PolskieWin/libre-launcher/releases/download/v4.30/LibreLauncher-4.30-full-release.apk">Full APK</a> · 81.0 MB</li><li><a href="https://github.com/PolskieWin/libre-launcher/releases/download/v4.30/LibreLauncher-4.30-noruntime-release.apk">No-runtime APK</a> · 34.2 MB</li></ul>
 <p style="margin-top:10px"><a href="https://github.com/PolskieWin/libre-launcher/releases" rel="noopener">All releases and checksums on GitHub →</a></p></div>
 
 <article class="release reveal latest"><h2 id="v4.30">v4.30<span class="tag">Latest</span></h2><time datetime="2026-12-25">2026-12-25</time><p class="sub">Touch sync fix, polished control editor, LibreGL option, and faster native controls.</p><ul><li><b>Touch input sync fix.</b> Fixed the ~5 cm click offset on LibreGL and LibreMobile across both normal (<code>TextureView</code>) and alternate (<code>SurfaceView</code>) rendering by recreating EGL surfaces on resize, querying authoritative EGL surface dimensions, delivering deferred GLFW window/framebuffer callbacks, and clamping cursor coordinates before dispatch.</li><li><b>Control editor overhaul.</b> Made the properties drawer full-height scrollable with docked <code>DELETE</code> / <code>CLONE</code> / <code>+ SUB</code> header actions, weighted rows, taller sliders with no clipping, and eliminated stray floating handles and duplicate action pills.</li><li><b>Lockable draggable menu button.</b> Replaced the fixed cogwheel with a draggable <code>DrawerPullButton</code>; hold ~500 ms to lock or unlock its position with haptic feedback, padlock badge, and persisted state.</li><li><b>3D skin &amp; cape preview fix.</b> Switched to a per-pixel software Z-buffer, positioned the cape cleanly behind jacket and sleeve overlays with proper back-face culling, and removed outer-layer seam flickering.</li><li><b>Native controls &amp; converters.</b> Added a native controls schema with Pojav and Zalith layout converters and updated bindings.</li><li><b>UI &amp; renderer updates.</b> Added M3 Expressive sliders, upgraded the built-in File Explorer, reworked themed home-screen widgets, added the experimental LibreGL fast-path backend with Force Backend toggle, and expanded mod compatibility rules.</li></ul></article>
@@ -68,7 +68,7 @@
 
 <section class="section"><div class="wrap"><div class="cta-band reveal">
 <h2>Get Libre Launcher v4.30</h2><p>Free and open source for Android. No ads, no paywalls.</p>
-<div class="cta"><a class="btn btn-primary" href="https://github.com/PolskieWin/libre-launcher/releases/download/v4.30/LibreLauncher-4.30-stripped-release.apk">Download APK (33.9 MB)</a><a class="btn" href="/guide/">Setup guide</a></div>
+<div class="cta"><a class="btn btn-primary" href="https://github.com/PolskieWin/libre-launcher/releases/download/v4.30/LibreLauncher-4.30-stripped-release.apk">Download APK (34.4 MB)</a><a class="btn" href="/guide/">Setup guide</a></div>
 </div></div></section>
 </main>
 <footer class="footer"><div class="wrap">
