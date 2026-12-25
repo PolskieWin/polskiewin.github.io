@@ -98,15 +98,15 @@
   const starsEl = $('#stat-stars');
   const dlEl = $('#stat-downloads');
   if (starsEl || dlEl) {
-    const CACHE_KEY = 'libre_gh_stats_v1';
+    const CACHE_KEY = 'libre_gh_stats_v2';
     const formatNum = n => {
       if (n >= 1000000) return (n / 1000000).toFixed(1).replace(/\.0$/, '') + 'M';
       if (n >= 1000) return (n / 1000).toFixed(1).replace(/\.0$/, '') + 'K';
       return String(n);
     };
     const apply = (stars, dls) => {
-      if (starsEl && typeof stars === 'number' && stars > 0) starsEl.textContent = formatNum(stars);
-      if (dlEl && typeof dls === 'number' && dls > 0) dlEl.textContent = formatNum(dls);
+      if (starsEl && typeof stars === 'number' && stars >= 0) starsEl.textContent = formatNum(stars);
+      if (dlEl && typeof dls === 'number' && dls >= 0) dlEl.textContent = formatNum(dls);
     };
     try {
       const cached = JSON.parse(sessionStorage.getItem(CACHE_KEY) || 'null');

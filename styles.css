@@ -200,12 +200,11 @@ ul{margin:0;padding:0}
 .note{color:var(--on-surface-variant);font-size:.9rem;margin-top:16px}
 
 /* ---------- steps + changelog ---------- */
-.steps{list-style:none;counter-reset:s;display:grid;gap:12px;max-width:860px}
-.steps li{counter-increment:s;background:var(--surface-container);border:1px solid var(--outline-variant);border-radius:var(--r-lg);padding:20px 22px 20px 80px;position:relative}
-.steps li:nth-child(even){border-radius:var(--r-xl) var(--r-md) var(--r-xl) var(--r-md);background:var(--surface-high)}
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;width:100%;max-width:860px;margin:0;padding:0}
+.steps li{counter-increment:s;min-width:0;background:var(--surface-container);border:1px solid var(--outline-variant);border-radius:var(--r-lg);padding:20px 22px 20px 80px;position:relative}
 .steps li::before{content:counter(s);position:absolute;left:18px;top:18px;width:44px;height:44px;border-radius:50%;background:var(--primary-container);color:var(--on-primary-container);font-weight:850;font-size:1.08rem;display:grid;place-items:center}
-.steps li:nth-child(3n+2)::before{border-radius:14px;background:var(--secondary-container);color:var(--on-secondary-container)}
-.steps li:nth-child(3n)::before{border-radius:30% 70% 60% 40%/40% 35% 65% 60%;background:var(--tertiary-container);color:var(--on-tertiary-container)}
+.steps li:nth-child(3n+2)::before{background:var(--secondary-container);color:var(--on-secondary-container)}
+.steps li:nth-child(3n)::before{background:var(--tertiary-container);color:var(--on-tertiary-container)}
 .steps h3{margin-bottom:.25em}
 .steps p{color:var(--on-surface-variant);margin:0}
 .release{background:var(--surface-container);border:1px solid var(--outline-variant);border-radius:var(--r-lg);padding:24px 26px;margin-bottom:12px;max-width:860px}
@@ -295,6 +294,7 @@ code{font-family:var(--mono);font-size:.9em;background:var(--surface-highest);pa
   .matrix td.us{background:var(--primary-container);border:1px solid var(--amber-border);color:var(--on-primary-container)}
   .matrix td.us::before{color:var(--primary)}
 
+  .steps{gap:12px}
   .steps li{padding:18px 16px 18px 70px}
   .steps li::before{left:14px;top:16px;width:40px;height:40px}
 }
