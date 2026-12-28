@@ -1,0 +1,32 @@
+# Libre Launcher for Android
+
+> Free, open-source (LGPLv3) Android launcher for Minecraft: Java Edition by PolskieWin. Latest release: v4.40 (released December 25, 2026). Official Microsoft account sign-in only (no offline/cracked accounts).
+
+## Key Facts
+- Platform: Android 8.0+
+- License: LGPLv3 (https://github.com/PolskieWin/libre-launcher)
+- APK builds (v4.40):
+  - Lite APK: 34.4 MB (recommended; downloads Java 21/25 on first launch)
+  - Full APK: 81.0 MB (bundles Java 21 and 25 ARM64 for offline first launch)
+  - No-runtime APK: 34.2 MB (F-Droid style; bring your own Java runtime)
+- Mod loaders: Fabric, Forge, NeoForge, Quilt with pre-launch compatibility checker
+- Mod discovery: Built-in Modrinth browser (.mrpack import) and .librepack instance sharing
+- Controls: Native Rust touch controls with scrollable editor, PojavLauncher/Zalith layout import, lockable menu button, Bluetooth/USB gamepads, and gyroscope aiming
+- Renderers: LibreMobile, Adreno Turnip driver manager, Mesa Zink Kopper, MobileGlues, and experimental LibreGL
+- Recording: Built-in 15–120 FPS screen recorder with game audio only (no mic, no watermark) and 15/30/60-second replay buffer
+- Account security: Official Microsoft OAuth login only, native account sealing, strict JWT validation, single-use launch tickets, system-CA-only TLS
+
+## Canonical Pages
+- [Home](https://polskiewin.github.io/): Overview, downloads (Lite/Full/No-runtime), screenshots, and v4.40 release highlights
+- [Features](https://polskiewin.github.io/features/): Mod loaders, controls, recording, renderers, themes, and widgets
+- [Compare](https://polskiewin.github.io/compare/): Side-by-side comparison vs PojavLauncher (~176 MB) and Copper Launcher (115.9 MB)
+- [Setup Guide](https://polskiewin.github.io/guide/): 5-minute guide to play Minecraft: Java Edition on Android and tune FPS on low-end phones
+- [Changelog](https://polskiewin.github.io/changelog/): Release history from v3.70 to v4.40
+- [FAQ](https://polskiewin.github.io/faq/): APK choice, Minecraft versions, Java 21/25 ARM64, renderers, low-end phones, and Pojav control import
+- [Why Libre Launcher](https://polskiewin.github.io/why-libre-launcher/): Reasons Android players choose Libre Launcher
+- [Credits](https://polskiewin.github.io/credits/): Upstream launchers (PojavLauncher, Amethyst, MojoLauncher, Copper Launcher) and open-source licenses
+
+## Official Links
+- GitHub Repository: https://github.com/PolskieWin/libre-launcher
+- Releases: https://github.com/PolskieWin/libre-launcher/releases
+- Discord: https://discord.gg/KJpCVzRzRy
